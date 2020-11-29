@@ -1,19 +1,19 @@
 _This is an OCR'ed version of the text from Volume 1._
 
 In the First Provincial Congress, on the 26th of October,
-. 1774, a committee, appointed "to consider what is necessary
+1774, a committee, appointed "to consider what is necessary
 to be done for the defence and safety of the Province &c,"
 made a report, upon which a resolve was immediately passed,
 making provision for the appointment of a Committee of
-Safety, who were empowered and directed, ^'when ever they
+Safety, who were empowered and directed, "when ever they
 shall judge it Necessary for the safety and Defence of the
 Inhabitants of this province and their Property against such
 person or persons as aforesaid to alarm, muster, and cause to
 be assembled with the utmost expedition, and compleatly
 armed accourtied and supplied with provisions sufficient for
 their support in their march to the place of Rendezvous, such
-and so many of the ^Militia of this Province as they shall judge
-necessary for the ends aforesaid ". Provision was made for
+and so many of the Militia of this Province as they shall judge
+necessary for the ends aforesaid". Provision was made for
 the pay and subsistence of the force so assembled, and for the
 appointment of general officers. It was also resolved that such
 companies of the existing militia as had not already chosen
@@ -21,85 +21,85 @@ officers should do so forthwith, and where said officers should
 "Judge the limits of the present Regiments too extencive,"
 they should divide them and adjust their limits and proceed
 to elect field officers to command the regiments so formed.
-The field officers so appointed were directed to endeavor " to
+The field officers so appointed were directed to endeavor "to
 enlist one quater at ye least of the Number of the respective
 Companies, and form them into Companies of Fifty privates
-at the least who shall Equip and hold themselves in Readi-
-ness on the shortest notice from the said Committee of Safety
+at the least who shall Equip and hold themselves in Readiness
+on the shortest notice from the said Committee of Safety
 to March to the place of Rendezvous, and that each and every
 Company so formed Choose a Captain & two Lieutenants to
 Command them on any such Emergent and necessary Service
 as they may be called to by the Committee of Safety aforesaid
-tuul tluit the said Captain & Subalterns so elected form the
-said Companies into Battalions to consist of Nine Com})anies
-each, and that the Cai)tains & subalterns of each Battalion so
+and that the said Captain & Subalterns so elected form the
+said Companies into Battalions to consist of Nine Companies
+each, and that the Captains & subalterns of each Battalion so
 formed proceed to Elect Field Officers to Command the same."
 It was also recommended that the inhabitants of the province
 provide themselves with arms and equipments "and perfect
-themselves in the ^Military skill/' and that, if any were not
+themselves in the Military skill," and that, if any were not
 provided with arms and ammunition, according to law, or if
 any town or district were not provided with the full town
-stock of arms and ammunition, according to law, the select-
-men of such town or district were to take effectual care, with-
-out delay, to provide the same. This same resolve of the
-Provincial Congress [jrovided for the purchase by the Com-
-mittee of Safety of cannon, small arms, annuunition and ord-
-nance stores, to the value of £20,837, to be deposited in such
+stock of arms and ammunition, according to law, the selectmen
+of such town or district were to take effectual care, without
+delay, to provide the same. This same resolve of the
+Provincial Congress provided for the purchase by the Committee
+of Safety of cannon, small arms, ammunition and ordinance
+stores, to the value of £20,837, to be deposited in such
 secure places as the Committee of Safety should direct.
 
-Tlie minute-men were organized under this resolve, and it
-accounts for the promptness with Avhich they assembled in
+The minute-men were organized under this resolve, and it
+accounts for the promptness with which they assembled in
 response to the alarm of the 19th of April, 1775. It is a
 notable fact that the rolls for that service are in better form
 and better prepared than any others in the possession of the
 Commonwealth. Of course but a small fraction of those
 credited with service at the time of the Lexington alarm took
-pait in the actual affair of that day, l)ut the minute-men who
-assembled and marclied to Cambridge and Roxbury on that
+part in the actual affair of that day, but the minute-men who
+assembled and marched to Cambridge and Roxbury on that
 alarm formed the nucleus of the first army organized, which
-later, under AVashinglon, laid siege to Boston.
+later, under Washington, laid siege to Boston.
 
-On the day following the passage of the resolve above men-
-tioned, the Committee of Safety and three general officers
+On the day following the passage of the resolve above mentioned,
+the Committee of Safety and three general officers
 were appointed, Jedediah Preble, Artemas Ward and Seth
-Pomeroy 1)eing chosen as first, second and third in command
+Pomeroy being chosen as first, second and third in command
 respectively.
 
 Oct. 29, 1774, a resolve was passed that an extract from
-the resolves relative to the militia l)e })rinted and a copy
+the resolves relative to the militia be printed and a copy
 thereof sent to every town and district in the province, and
 two additional members were appointed on the Committee of
 Safety.
 
-Under date of Dec. 8, 1774, John Thomas and AVilliam
+Under date of Dec. 8, 1774, John Thomas and William
 Heath were chosen as general officers in addition to those
-previously a])pointed.
+previously appointed.
 
 Dec. 10, 1774, the committee on the state of the province
 reported to the Provincial Congress an address "To the
-Freeholders and other Inhal)itants of the Towns and Districts
+Freeholders and other Inhabitants of the Towns and Districts
 of Massachusetts Bay," which was accepted and ordered to be
-l)rinted in all the Boston newspapers and also in hand bills,
-and a copy thereof sent- to all the towns and districts in the
+printed in all the Boston newspapers and also in hand bills,
+and a copy thereof sent to all the towns and districts in the
 province. In this address, after a recital of the grievances
 and oppressions laid upon the people of the province and of
-the necessity of guarding their rights and liberties, the follow-
-ing reference is made to the need of military preparation :
+the necessity of guarding their rights and liberties, the following
+reference is made to the need of military preparation:
 "The improvement of the Militia in general in the Art
 Military has been therefore thought necessary, & strongly
-recommended by this Congress. We now think that par-
-ticular care should be taken by the Towns and Districts in
-this Colony, that each of the minute men not already pro-
-vided therewith, should ])e immediately equipped with an
-eifective Fire arm, Bayonet, Pouch, Knapsack, Thirty rounds
+recommended by this Congress. We now think that particular
+care should be taken by the Towns and Districts in
+this Colony, that each of the minute men not already provided
+therewith, should be immediately equipped with an
+effective Fire arm, Bayonet, Pouch, Knapsack, Thirty rounds
 of Cartriges and Ball, and that they be disciplined three times
 a week and oftener as opportunity may offer. To encourage
 these our worthy Countrymen to obtain the skill of complete
-soldiers, we recommend it to the Towns & Districts forth-
-with to pay their own minute men a reasonable consideration
-for their services. — And in case of a general Muster, their
+soldiers, we recommend it to the Towns & Districts forthwith
+to pay their own minute men a reasonable consideration
+for their services. &mdash; And in case of a general Muster, their
 further services must be recompensed by the province. An
-attention to discipline the militia in general is however b}^
+attention to discipline the militia in general is however by
 no means to be neglected." On the same day a resolve was
 passed, directing "That a Gentleman be appointed in each
 County, to apply to the Field Officers of the Regiments within
@@ -110,94 +110,93 @@ Militia, and return the same unto Mr. Abraham Watson at
 Cambridge."
 
 The Second Provincial Congress, on the 9th of February,
-1775, confirmed the powers of the Committee of Safety, re-
-peated the recommendations of the previous congress relative
+1775, confirmed the powers of the Committee of Safety, repeated
+the recommendations of the previous congress relative
 to the militia, and appointed Jedediah Preble, Artemas Ward,
 Seth Pomeroy, John Thomas and William Heath, as general
 officers, ranking in the order named, to command the troops
-when called into seiwice. Feb. 14, 1775, another general
-officer was chosen in the person of John WhitcomI). On
+when called into service. Feb. 14, 1775, another general
+officer was chosen in the person of John Whitcomb. On
 the same day, a resolve was passed recommending that the
-commandino: officers of each regiment of minute-men, formed
+commanding officers of each regiment of minute-men, formed
 or to be formed, or of any separate companies, review their
 respective commands, and make return of their numbers and
-equipment to the congress at the beginning of the next ses-
-sion, and the colonels of the militia regiments of the province
+equipment to the congress at the beginning of the next session,
+and the colonels of the militia regiments of the province
 were recommended to do likewise.
 
 April 5, 1775, the congress passed a resolve embodying
 articles, rules and regulations for the Massachusetts army
-''that may be raised for the defence and Security of our lives,
+"that may be raised for the defence and Security of our lives,
 liberties and Estates," and on April 8, appointed delegates to
-repair to Connecticut, Rhode Island and Xew Hampshire, to,
+repair to Connecticut, Rhode Island and New Hampshire, to,
 inform them of the determination of Massachusetts to raise
 and establish an army for her security and defence, and to
 request the co-operation of those colonies by furnishing their
 respective quotas for general defence.
 
 Five days later, April 13, the Committee of Safety was
-authorized to form " six Companies of the Train for the Artil-
-lery alread}' provided by this Colony to immediately enter on
+authorized to form "six Companies of the Train for the Artillery
+already provided by this Colony to immediately enter on
 discipline, and constantly be in readiness to enter the service
-of the Colony when an Army shall be raised ; " and the com-
-mittee were empowered " to draw on the Public Treasury
+of the Colony when an Army shall be raised;" and the committee
+were empowered "to draw on the Public Treasury
 for paying said Companies a suitable consideration for their
 services."
 
 The events of the nineteenth of April brought matters to a
 crisis, and on Sunday, April 23, the Provincial Congress, then
-sitting at Watertown, passed the following resolves : —
+sitting at Watertown, passed the following resolves: &mdash;
 
-Resolved unanimously that it is necessary for the defence of the
+_Resolved_ unanimously that it is necessary for the defence of the
 Colony that an Army of 30,000 Men be immediately raised and
 established.
 
-Resolved, That 13,000 Men be raised immediately by this Province.
+_Resolved_, That 13,000 Men be raised immediately by this Province.
 
 The Committee of Safety had already, on the 21st of April,
 resolved that an army of 8,000 men be enlisted, but this of
-course was superseded by the action of the Provincial Con-
-gress.
+course was superseded by the action of the Provincial Congress.
 
 On the 25th of April, it was moved and passed unanimously
-by the Provincial Congress that the companies in each regi-
-ment be reduced from 100 men each to 59 men, including 3
+by the Provincial Congress that the companies in each regiment
+be reduced from 100 men each to 59 men, including 3
 officers. It was also moved and passed that each regiment be
 reduced to ten of such companies.
 
-April 2Q, the Committee of Safety resolved that as many
-men out of the minute companies asseml)led as had not already
+April 26, the Committee of Safety resolved that as many
+men out of the minute companies assembled as had not already
 enlisted into the army should do so immediately, that the
-quota to be raised from the towns might l)e known as soon as
+quota to be raised from the towns might be known as soon as
 possible. And again, on April 29, they voted that orders
-be sent to the jieighboring towns requiring that one-half the
-militia be immediately sent to Roxbury and Cani])ridge and
-the remainder hold themselves in readiness to march at a min-
-ute's warning. This was followed hy a resolve passed l)y the
+be sent to the neighboring towns requiring that one-half the
+militia be immediately sent to Roxbury and Cambridge and
+the remainder hold themselves in readiness to march at a minute's
+warning. This was followed by a resolve passed by the
 Provincial Congress on the 4th of May, providing for granting
 advance pay to soldiers enlisting in the army to be raised, and
-the sum of 20s. was allowed to each private and non-commis-
-sioned officer who should so enlist ; and two days later. Gen.
-John Whitcoml) and Col. Benjamin Lincoln were appointed
+the sum of 20s. was allowed to each private and non-commissioned
+officer who should so enlist ; and two days later. Gen.
+John Whitcomb and Col. Benjamin Lincoln were appointed
 muster masters of the Massachusetts army, to muster and
 swear in all able-bodied and effective men who should enlist,
-and to pay over the advance money to all such as passed mus-
-ter. Later, Col. Asa Whitcomb was appointed to serve as
+and to pay over the advance money to all such as passed muster.
+Later, Col. Asa Whitcomb was appointed to serve as
 muster master in place of Gen. John Whitcomb, who declined
-his appointment. On the same day. May 4, the Committee
+his appointment. On the same day, May 4, the Committee
 of Safety transmitted a letter to the governor of Connecticut,
 requesting the authorities of that colony to send forward
 three or four thousand men, without delay, in consideration
-of the pressing and urgent need of the colony of Massachu-
-setts. A similar letter was sent to the governor of Rhode
+of the pressing and urgent need of the colony of Massachusetts.
+A similar letter was sent to the governor of Rhode
 Island.
 
 At the sitting of May 8, 1775, the Provincial Congress
-established the form of an oath to be administered to the offi-
-cers and private soldiers of the army ; and, as such obligation
-cannot fail to be of interest, it is sriven herewith : —
+established the form of an oath to be administered to the officers
+and private soldiers of the army ; and, as such obligation
+cannot fail to be of interest, it is given herewith: &mdash;
 
-Resolved, That all officers and soldiers of the Massachusetts army
+_Resolved_, That all officers and soldiers of the Massachusetts army
 now raising for the defence and security of the rights and liberties of
 this and our sister colonies in America, shall each and every of them
 excepting only the General Officers, repeat and take the following
@@ -206,15 +205,15 @@ Massachusetts army, to which I belong, for the defence and security
 of the estates, lives and liberties of the good people of this & the
 sister colonies in America, in opposition to ministerial tyrany by
 which they are or may be oppressed, and to all other enemies &
-opposers whatsoever ; that I will adhere to the rules & regulations
+opposers whatsoever; that I will adhere to the rules & regulations
 of sd army, observe & obey the generals & other officers set over
-me : and disclose and make known to said officers all traiterous con-
-spiraces, attempts and designs whatsoever Avhich I shall know to be
+me: and disclose and make known to said officers all traiterous conspiraces,
+attempts and designs whatsoever which I shall know to be
 made against said army or any of the english american colonies, so
 help me God."
 
-At a later period the form of oath administered on enlist-
-ment was simplified.
+At a later period the form of oath administered on enlistment
+was simplified.
 
 On the same day the foregoing resolve was passed, a com-
 mittee was a})i)ointed with instructions to inquire into the
