@@ -128,10 +128,6 @@ dated Camp Bald Hill ; also, muster roll for April, 1782 ; enlistment, during wa
 
 
 
-IX THE ^VAR OF THE REVOLUTION. 
-
-
-
 Abbet, John, Marblehead. Private, Capt. Baker's co., Col. Hutchinson's regt.; in 
 
 service 1776 ; enlistment, 12 months ; reported deserted. 
@@ -282,8 +278,6 @@ from Nov. I to Dec. 31, 1778 ; service, 2 mos. [See Abiel Abbot.]
 
 
 
-IN THE WAR OF THE REVOLUTION. 
-
 
 
 Abbot, Abial. Private, Capt. John Hartwell's co.. Col. Dike's regt. ; pay abstract for 
@@ -406,7 +400,7 @@ from Capt. John Abbot, Jr.'s (2d) co., Essex Co. regt., dated Andover, Feb.
 16, 1778; enlistment, 3 years; joined Capt. Fox's co.. Col. Henley's regt. 
 
 Abbot, Cato, Chelmsford. Private, Capt. William H. Ballard's co., Col. Brooks's regt. ; 
-Continental Army paj- accounts for service from Marcii 2(>, 1777, to Dec. 31, 1779; 
+Continental Army pay- accounts for service from Marcii 2(>, 1777, to Dec. 31, 1779; 
 enlistment, 3 years; reported transferred to Capt. Day's co., Oct. 31 [?] ; also, 
 muster roll of Capt. Luke Day's co., for March and April, 1779, dated Cherry 
 Valley. 
@@ -415,8 +409,6 @@ Abbot, Daniel. Capt. John Ford's co., Col. Robinson's regt.; receipt for wages f
 Feb. 5 to April 1, 177G, dated Chelmsford 
 
 
-
-IX THE WAR OF THE REVOLUTION. 
 
 
 
@@ -552,9 +544,6 @@ charged Oct. 4, 1779 ; service, 2 mos. 25 days, with guards at Rutland ; enlistm
 
 
 
-IX THE WAR OF THE REVOLUTION. 
-
-
 
 Abbot, Isaac. Private, Capt. Thomas Whipple's co. ; enlisted April 20, 1780; dis- 
 charged Dec. 20, 1780; service, 8 mos. 1 day, with guards at Rutland. 
@@ -675,7 +664,7 @@ March 13, 1780.
 
 Abbot, John, Holden. List of men raised for the 6 months service and returned by 
 Brig. Gen. Paterson as having passed muster, in a return dated Camp Totoway, 
-Oct. 2."), 1780; also, Capt. Benjamin Heywood's co., 6th regt.; paj' I'oU for 
+Oct. 2."), 1780; also, Capt. Benjamin Heywood's co., 6th regt.; pay' I'oU for 
 6 months men raised by the town of Holden for service in Continental Army dur- 
 ing 1780 ; marched July 9, 1780 ; discharged Jan. 12, 1781 ; service, 6 mos. 12 days ; 
 also, order for wages dated West Point, Jan. 12, 1781. 
@@ -691,7 +680,6 @@ the alarm of April 19, 1775 ; service, 1^ days.
 
 
 
-IN THE WAR OF THE REVOLUTION. 11 
 
 Abbot, Jonathan, Andover. Ensign, Capt. Joshua Holt's co., which marched oa the 
 alarm of April 19, 1775, to Camlmdge ; service, 1^ days'; also, 2d Lieutenant, 
@@ -837,7 +825,6 @@ to Dec. 31, 1779.
 
 
 
-m THE WAR OF THE REVOLUTION. 13 
 
 Abbot, Nehemiah, Ipswich. Private, Capt. Thomas Bumhaiu's co., which marched 
 on the alarm of April 19, 1775; service, 3 days. 
@@ -968,7 +955,6 @@ ton's CO. of invalids. Col. Lewis Nicola's regt. ; muster roll dated Boston, Sep
 
 
 
-m THE WAR OF THE REVOLUTION. 15 
 
 Abbot, Stephen, Andover. Lieutenant, Capt. Benjamin Farnum's co.. Col. Ebenezer 
 Francis's regt. ; pay abstract for 54 da.vs rations to date of arrival at Bennington ; 
@@ -980,7 +966,7 @@ Army pay accounts for service from Jan. 1, 1777, to Dec. 31, 1779 ; service, 17 
 as Lieutenant, 19 mos. as Captain; also, muster return dated Jan. 24, 1778; 
 reported furloughed ; also, muster roll for March, 1779, dated West Point ; reported 
 furloughed by Gen. McDougall from Feb. 2 to May 15, 1779; also, return dated 
-West Point, Aug. 10, 1779 ; also, Continental Army paj' accounts for service from 
+West Point, Aug. 10, 1779 ; also, Continental Army pay' accounts for service from 
 Jan. 1, 1780, to Dec. 31, 1780; also, muster roll for Oct. 1, Dec, 1780, dated Huts 
 near West Point; reported furloughed by Col. Brooks until April 1, 1781. 
 
@@ -1024,7 +1010,7 @@ order for bounty coat or its equivalent in money, dated Cambridge, Oct. 27, 1775
 also, Capt. Daniel Wheelwright's co., Col. Ebenezer Francis's regt. ; return for 
 rations between date of enlistment, Feb. 1, 1777, and date of marching, April 26, 
 1777 ; also, Capt. Francis's co.. Col. Benjamin Tupper's regt. ; Continental Army 
-pay accounts for service from Fel>. 1, 1777, to Nov. 19, 1778; reported deserted 
+pay accounts for service from Feb. 1, 1777, to Nov. 19, 1778; reported deserted 
 Nov. 19, 1778. 
 
 Abbot, William, Chelmsford. Private, Col. Moses Parker's co., commanded by Lieut. 
@@ -1077,7 +1063,7 @@ ter Co.) regt.; enlisted Oct. 19, 1779; discharged Nov. 2.3, 1779; service, I mo
 Abbots, Caleb. Private, Capt. Benjamin Ames's co. ; return of men who served in 
 battle at Charlestown, dated Cambridge, June 19, 1775. 
 
-Abbott, Aakox, Greenwich. Corporal, 2d Lieut. Tliomas Weeks's co.. Col. Elisha Por- 
+Abbott, Aakox, Greenwich. Corporal, 2d Lieut. Thomas Weeks's co.. Col. Elisha Por- 
 ter's regt., which marched April 20, 1775, in response to tlie alarm of April 19, 
 1775; service, Hda.ys; also. Private, Capt. Samuel Billings's co., Col. Ebenezer 
 Learned's regt.; company return dated Oct. 7, 1775; also. Private, Capt. Isaac 
@@ -1105,7 +1091,6 @@ nental Armv.
 
 
 
-IN THE WAR OF THE REVOLUTION. 17 
 
 Abbott, Abijah, Framiiifjliani. List of men in Capt. Jesse Eames's co., Col. Samuel 
 BuUard's (5tli Middlesex Co.) regt., who request that the company be divided 
@@ -1252,7 +1237,6 @@ Col. Jonathan Glover's (5th Essex Co.) regt., dated Nov. 7, 1777 ; enlistment,
 
 
 
-IX THE WAR OF THE REVOLUTION. 19 
 
 Abbott, John, Berwick. Private, Capt. Sullivan's co., Col. Scammon's regt. ; enlisted 
 May 5, 1775; company return [probably Aug., 1775] ; a/so, Capt. Philip Hubbard's 
@@ -1393,7 +1377,6 @@ frontiers on Androscoggin River.
 
 
 
-IX THE WAR OF THE REVOLUTION. 21 
 
 Abbott, Stephen. Captain, Col. Benjamin Tupper's (10th) rejrt. ; pay abstract dated 
 Boston, June 14, 1781 ; also, muster rolls of field and stafi' officers from Jan. 1, 
@@ -1471,7 +1454,7 @@ in service Dec. 10, 1775.
 
 Abel, . [This name also appears under the form of Abell, Able.] 
 
-Abel, Bexjamix, Dartmouth. Private, Capt. Amasa Soper's co.. Col. Thomas Mar- 
+Abel, Benjamix, Dartmouth. Private, Capt. Amasa Soper's co.. Col. Thomas Mar- 
 shall's regt. ; pay roll for service from Dec. 20, 1776, to Feb. 10, 1777 ; marched to 
 Bennington ; also, Major's co.. Col. Marshall's regt. ; Continental Army pay 
 accounts for service from Jan. 1, 1777, to Dec. 30, 1777 ; reported died Dec. 30, 1777 ; 
@@ -1536,7 +1519,6 @@ line for 6 weeks ; dismissed Jan. 15, 1776
 
 
 
-IX THE AVAR OF THE REVOLUTION. 23 
 
 AuELL, Aaron. Capt. Samuel Healey's co. ; warrant to pay oflScers and men, dated 
 
@@ -1623,7 +1605,7 @@ bert ; engaged May 9, 1776 ; discharged June 24, 1776 ; service, 1 mo. 15 days.
 
 Aberxethy, . [This name appears under the form of Abenather.] 
 
-Abett, Bexjamix, Worthington [probably]. Private, Capt. Ebenezer AYebber's co., 
+Abett, Benjamix, Worthington [probably]. Private, Capt. Ebenezer AYebber's co., 
 Maj. Jonathan Clapp's regt. ; enlisted July 10, 1777; discharged Aug. 12, 1777; 
 service, 1 mo. 8 days, at the Westward, under Gen. Schuyler. 
 
@@ -1676,7 +1658,6 @@ Aborx, . [This name also appears under the form of Aborns, Ebarn.]
 
 
 
-IN THE WAR OF THE REVOLUTION. 25 
 
 Abokx, Aaron, Lynn. Private, Capt. Nathaniel Bancroft's co., which marched on the 
 alarm of April 19, 1775 ; service, 1 clay ; also, Capt. Gideon Foster's co.. Col. 
@@ -1816,14 +1797,13 @@ coat or its equivalent in money, dated Fort No. 3, Charlestown, Oct. 26, 1775,
 
 
 
-IN THE WAR OF THE REVOLUTIOX. 27 
 
-Abrahams, Bexjamix. Private, Lieut. Col. Jabez Hatch's (Boston) regt. ; service with 
+Abrahams, Benjamix. Private, Lieut. Col. Jabez Hatch's (Boston) regt. ; service with 
 detachment commanded Ijy Maj. Andrew S.ymmes, drafted to serve for 5 weeks 
 in guardin.!,' stores at and about Boston under Maj. Gen. Heath, by order of 
 Council of May 12, 1777. 
 
-Abrahams, John. Col. Michael Jackson's (8th) regt. ; statement of Continental l>al- 
+Abrahams, John. Col. Michael Jackson's (8th) regt. ; statement of Continental bal- 
 ances certified April 10, 1786 ; enlistment, 9 months. 
 
 Abrahams, Jonathan. Private, Capt. John Stutson's co., Maj. Edward Proctor's regt. 
@@ -1848,7 +1828,7 @@ Nov., 1776, dated North Castle ; also, receipt for wages for Oct. and Nov., 1776
 
 Abrahams, Woodward. Seaman, brigantine " Massachusetts," commanded by Capt. 
 John Fisk ; pay roll for service from Feb. 22, 1777, to July 31, 1777, dated Salem ; 
-also, paj' roll for service from July 31, 1777, to Oct. 16, 1777, dated Boston ; also, 
+also, pay' roll for service from July 31, 1777, to Oct. 16, 1777, dated Boston ; also, 
 list of prisoners delivered to Col. Gabriel Johonnot by Charles Waller, Commis- 
 sary of Prisoners, at Rhode Island, March 17, 1778. 
 
@@ -1962,9 +1942,8 @@ Nicola's regt. ; payroll for Oct.. 1779; stationed at Boston ; reported on furlo
 
 
 
-m THE WAR OF THE REVOLUTION. 29 
 
-AcKLEAT, John*. List of men enlisted into Continental Army for the term of 9 months 
+AcKLEAT, John. List of men enlisted into Continental Army for the term of 9 months 
 from the time of their arrival at Fishkill, ajfreeahle to resolve of April 20, 1778. 
 [Name ai)pears crossed out on the list.] 
 
@@ -2099,7 +2078,6 @@ Maj. Gen. Heath.
 
 
 
-IN THE WAR OF THE REVOLUTION. 31 
 
 Acres, John. Private, Capt. Roger Libby's co. ; enlisted Oct. 1, 1779; discharged Oct. 
 
@@ -2245,7 +2223,6 @@ coat (jr its equivalent in money, dated Cambridge, Dec. 23, 1775.
 
 
 
-IN THE WAR OF THE REVOLUTION. 33 
 
 Adames, Nathan. Private, Capt. Ralph Earll's co., Col. Danforth Keyes's regt. ; 
 enlisted July 10, 1778 ; discharged Aug. 10, 1778 ; service, 1 mo. Roll dated Camp 
@@ -2334,7 +2311,7 @@ Adams, , East Hoosuck. List of men signed by Col. Loammi Baldwin [year not
 
 given] ; reported also called "William Foy. 
 
-Adajis, Aarox, Sutton. Private, Capt. Samuel Sibley's co., which marched April 21, 
+Adams, Aarox, Sutton. Private, Capt. Samuel Sibley's co., which marched April 21, 
 1775, in response to the alarm of April 19, 1775, to Braintree; service, 7 days; 
 also, Corporal, Capt. Abraham Batcheller's co.. Col. Jonatlian Holman's regt. ; 
 service, 43 days; marched to Providence, 11. L, on the alarm of Dec, 1776; also, 
@@ -2389,7 +2366,6 @@ shire Co. regt., dated April, 1779; enlistment, 3 years.
 
 
 
-IN THE WAR OF THE REVOLUTION. 35 
 
 Adams, Akijah. Private, Capt. Robert Davis's co., Col. Freeman's regt. ; service, 
 1 mo. 7 days ; companj- raised for secret expedition to Rhode Island ; roll sworn 
@@ -2428,7 +2404,7 @@ Adams, Abraham, Newbury. Drummer, Lieut. John Bricket's co., which marched
 April 20, 1775, in response to the alarm of April 19, 1775, to Cambridge ; service, 
 4 days. 
 
-Adajis, Abraham, Brookfield. Sergeant, Capt. Asa Danforth's (Volunteer) co.. Col. 
+Adams, Abraham, Brookfield. Sergeant, Capt. Asa Danforth's (Volunteer) co.. Col. 
 Converse's regt. ; service, 22 days; company marched Sept. 23, 1777, to join Gen. 
 Gates's army; also, list of men who served to the credit of the 3d precinct of 
 Brookfield, dated June 30, 1778; credited with 2^ months service. 
@@ -2525,7 +2501,6 @@ Island.
 
 
 
-IN THE WAR OF THE REVOLUTION. 37 
 
 Adams, Andrew. Private, Capt. Benjamin Lemont's co., Col. McCobb's regt. ; enlisted 
 July 1, 1781 ; discharged Dec. 1, 1781 ; service, 5 mos., near Penobscot River. 
@@ -2568,7 +2543,7 @@ July 24, 1776; also, Private, list of men who went to Rhode Island for 27 days,
 dated Aug. 15, 1778. 
 
 Adams, Asa. Private, Capt. Seth Newton's co., Col. Abijah Stearns's regt.; enlisted 
-April 1, 1778; discharged July 2, 1778; service, 3 mos. 2 days, ^vith guards at 
+April 1, 1778; discharged July 2, 1778; service, 3 mos. 2 days, with guards at 
 Roxbury. 
 
 Adams, Asa. Private, Capt. John Homes's co.. Col. Jonathan Reed's (1st) regt. of 
@@ -2616,7 +2591,7 @@ Adams, Barxabas. Private, Capt. Peter Porter's co.. Col. Benjamin Simonds's (Ber
 shire Co.) regt. ; enlisted April 2G, 1777 ; discharged May 20, 1777 ; service, 25 days ; 
 marched to Saratoga, by order of Maj. Gen. Gates. Roll sworn to at Boston. 
 
-Adajis, Benjamin, Lynn. Drummer, Capt. Nathaniel Bancroft's co., which marched 
+Adams, Benjamin, Lynn. Drummer, Capt. Nathaniel Bancroft's co., which marched 
 on the alarm of April 19, 1775; service, 2 days. 
 
 AUA3IS, Benjamin, Sudbury. Private, Capt. Nathaniel Cudworth's co.. Col. Abijah 
@@ -2661,7 +2636,6 @@ to alarm list ; also, Capt. Fuller's co., Col. Thatcher's regt. ; enlisted March
 
 
 
-IN THE WAR OF THE REVOLUTION. 39 
 
 Adams, Benjamin, Townsend. Private, Capt. Samuel Douglass's co.. Col. James 
 Prescott's regt., which marched on the alarm of April 19, 1775; service, 4 days; 
@@ -2763,7 +2737,7 @@ Adams, Caleb. Capt. John Davis's co.. Col. Jonathan Cogswell's regt. ; enlisted 
 25, 1778; discharged Dec. 31, 1778; service, 3 mos. 9 days, guarding and fortify- 
 ing posts in and near Boston. 
 
-Adajis, Caleb. Sergeant, Capt. Nathaniel Heath's co. of guards ; enlisted Feb. 3, 
+Adams, Caleb. Sergeant, Capt. Nathaniel Heath's co. of guards ; enlisted Feb. 3, 
 1779; discharged May 2, 1779; service, 3 mos., at Boston, under Maj. Gen. Gates. 
 
 Adams, Caleb, Boston. Descriptive list of enlisted men, dated July 22, 1780; Capt. 
@@ -2798,7 +2772,6 @@ dated June 29, 1777.
 
 
 
-IN THE WAR OF THE REVOLUTION. 41 
 
 Adams, Daniel, Westborough. Private, Capt. Edmund Brigham's co., Maj. Gen. 
 
@@ -2935,7 +2908,6 @@ regt.; muster roll dated Aug. 1, 1775; enlisted May 1, 1775; service, 3 mos.
 
 
 
-m THE WAR OF THE REVOLUTION. 43 
 
 Adams, David. Capt. John Ford's co. ; receipt for wages, etc., dated Ticonderoga, 
 Aug. 28, 1776; also, receipt dated Ticonderoga, Oct. 2, 1776. 
@@ -2994,7 +2966,7 @@ Adams, Edward, Charlton. Private, Capt. Samuel Curtis's co.. Col. Ebenezer
 Learned's regt.; muster roll dated Aug. 1, 1775; enlisted April 26, 1775; service, 
 1 mo. 18 days. 
 
-Adajis, Edward. Private, Capt. Jonas Richardson's co.. Col. James Frye's regt. ; 
+Adams, Edward. Private, Capt. Jonas Richardson's co.. Col. James Frye's regt. ; 
 receipt for advance pay dated Cambridge, June 9, 1775 ; also, company return 
 [probably Oct., 1775] ; enlisted April 29, 1775; also, order for bounty coat or its 
 equivalent in money, dated Cambridge, Dec. 22, 1775. 
@@ -3076,7 +3048,6 @@ Island; marched to Tiverton, K. I.
 
 
 
-IN THE WAR OF THE REVOLUTION. 45 
 
 Adams, Elias. List of men in Capt. Nathan Thayer's co. ; service, 3 mos. [year not 
 
@@ -3171,7 +3142,7 @@ CO., Col. Moses Little's regt ; muster roll dated Aug. 1, 177'); enlisted April 
 from the time of their arrival at Fishkill, June 11, 1778; age, 22 yrs.; stature, 
 5 ft. 8 in. ; complexion, dark. 
 
-Adajis, Ephraim, Townsend. Private, Capt. Samuel Dousilass's co.. Col. James 
+Adams, Ephraim, Townsend. Private, Capt. Samuel Dousilass's co.. Col. James 
 Prescott's regt., which marched on the alarm of April 19, 1775; service, 5 days; 
 also, Capt. Henry Farwell's co., Col. William Prescott's regt. ; muster roll dated 
 Aug. 1, 1775; enlisted July 19, 1775; service, 13 days; also, company return 
@@ -3213,7 +3184,6 @@ on an alarm at Cambridge, May 1, 1775.
 
 
 
-IN THE WAR OF THE REVOLUTION. 47 
 
 Adams, Francis. Private, Capt. Abraham Batcheller's co., Col. Jonathan Holman's 
 regt. ; service, 21 days, on an alarm at Rhode Island, in Dec, 1776; marched to 
@@ -3250,7 +3220,7 @@ of June 9, 1779; Capt. Fish's co.. Col. Freeman's regt.; age, 17 yrs.; stature,
 also, Capt. Page's co.. Col. Smith's (13th) regt.; enlisted Aug. 17, 1779; dis- 
 charged May 17, 1780 ; enlistment, 9 months. 
 
-Adajis, Henry. List of men mustered in Suffolk Co. as returned by Nathaniel Barber, 
+Adams, Henry. List of men mustered in Suffolk Co. as returned by Nathaniel Barber, 
 Muster Master, dated Boston, Jan. 19, 1777; Maj. Ebenezer Stevens's regt.; 
 enlistment, 3 years. 
 
@@ -3348,7 +3318,6 @@ Brewer's regt. ; muster return made agreeable to order of Council of Dec. 26,
 
 
 
-IN THE WAR OF THE REVOLUTIOX. 49 
 
 Adams, Jacob. Return of men enlisted into Continental Army from Capt. Ebenezer 
 Gove's (1st) CO., Col. William Mcintosh's (1st Suffolk Co.) re«t., dated Feb. 21, 
@@ -3398,7 +3367,7 @@ Adams, James. Seaman, brig " Hazard," commanded by Capt. John F. Williams ;
 engaged Nov. 30, 1778 ; discharged April 20, 1779; service, 4 mos. 20 days. Roll 
 dated Boston. 
 
-Adajis, James. Private, Capt. Samuel Heald's (Light Infantry) co., Col. John JacoI>s's 
+Adams, James. Private, Capt. Samuel Heald's (Light Infantry) co., Col. John Jacobs's 
 regt.; enlisted Sept. 15, 1779; discharged Nov. 15, 1779; service, 2 mos. 4 days, 
 on an alarm at Rhode Island. 
 
@@ -3485,12 +3454,11 @@ credited with 17.i months service.
 
 
 
-IN THE WAR OF THE REVOLUTION. 51 
 
 Adams, Jesse. Private, Capt. John Banister's co.. Col. Job Cushing's regt. ; enlisted 
 Sept. 7, 1777 ; discharged Xov. 29, 1777 ; service, 3 mos. 2 days, at the Northward. 
 
-Adams, Joel, Montague. Private, Capt. Rof>ert Oliver's co.. Col. Samuel Williams's 
+Adams, Joel, Montague. Private, Capt. Robert Oliver's co.. Col. Samuel Williams's 
 regt., which marched April 22, 1775, in response to the alarm of April 19, 1775, 
 from Conway; service, 17 days. 
 
@@ -3558,7 +3526,7 @@ Adams, John, Milton. Corporal, Capt. Elijali Vose's cc. Col. Greaton's (late Hea
 for bounty coat or its equivalent in money, dated Camp at Cambridge, Dec. 2, 
 1775. 
 
-Adajis, John, Newburyport. Private, Capt. Moses Nowell's co., which marched on 
+Adams, John, Newburyport. Private, Capt. Moses Nowell's co., which marched on 
 the alarm of April 19, 1775; service, 4 days; also, 4th Sergeant, Capt. Nowell's 
 CO.; payrolls for service from July 11, 1775, to Dec. 31, 1775; service, 6 mos. 
 6 days ; stationed at Newburyport. 
@@ -3596,7 +3564,7 @@ order for advance pay dated Boston, June 4, 1776 ; also, pay rolls for service f
 Aug. 1, 1776, to Dec. 1, 1776; also, Capt. Philip Marett's co., Col. Crafts's regt.; 
 pay roll for se^^^ce from Dec. 1, 1776, to Feb. 1, 1777, 2 months. 
 
-Adajis, John. Corporal, Capt. Ebenczer Washburn's co.. Col. Thomas Lothrop's regt., 
+Adams, John. Corporal, Capt. Ebenczer Washburn's co.. Col. Thomas Lothrop's regt., 
 Gen. Joseph Cusliing's brigade ; service, 17 days, in Dec, 1776, on an alarm at 
 Bristol, R. I. Roll dated Kingston, R. I. 
 
@@ -3619,7 +3587,6 @@ also, list of deserters from Col. Bailey's (2d) regt.; age, 28 j'rs. ; stature, 
 
 
 
-IN THE WAR OF THE REVOLUTIOX. 53 
 
 Adams, John. Private, Capt. Ephraim Fitch's co.. Col. Ashley's (Berkshire Co.) regt. ; 
 enlisted July 21, 1777; discharged Aug. 14, 1777; service, 25 days. 
@@ -3709,7 +3676,7 @@ Adams, John. Private, Capt. Daniel Gilbert's co.. Col. Josiah Whitney's regt. ; 
 Aug. 2, 1778; discharged Sept. 13, 1778; service, 1 mo. 16 days, on an alarm at 
 Rhode Island. 
 
-Adajis, John, Medway. List of men in service at various times subsequent to April 
+Adams, John, Medway. List of men in service at various times subsequent to April 
 19, 1775, dated April 13, 1778; also, list of men to serve in Boston until Jan. 1, 
 1779, dated Sept. 23, 1778. 
 
@@ -3750,7 +3717,6 @@ Rhode Island.
 
 
 
-IX THE WAR OF THE REVOLUTION. 55 
 
 Adams, John. Private, Capt. Haskell's co., Col. Bradford's (14th) regt. ; enlisted July 
 23, 1779; discharged April 23, 1780; enlistment, 9 months. 
@@ -3784,7 +3750,7 @@ Worcester Co.) regt.; enlisted Dec. 8, 1776; discharged Jan. 20, 1777; service, 
 mo. 15 days, at Providence; roll dated Northbridge; also, pay roll for service 
 from July 28, 1780, to Aug. 8, 1780, 15 days, on an alarm at Rhode Island. 
 
-Adajis, John. Private, Capt. Asa Fairbanks's co., Maj. Seth Bullard's regt. ; enlisted 
+Adams, John. Private, Capt. Asa Fairbanks's co., Maj. Seth Bullard's regt. ; enlisted 
 July 27, 1780; discharged Aug. 3, 1780; service, 9 days, on an alarm at Rhode 
 Island. Roll dated Franklin. 
 
@@ -3888,7 +3854,6 @@ the Continental Army during 1780; marched Juh' 17, 1780; discharged Dec. 8,
 
 
 
-IN THE WAR OF THE REVOLUTION. 57 
 
 Adams, Jonas. Private, Capt, John Homes's co., Col. Jonathan Reed's regt. ; enlisted 
 April 1, 1778; discharsed July 4, 1778; service, 3 mos. 3 days, with guards at 
@@ -3897,7 +3862,7 @@ Cambridge; enlistment, 3 months.
 Adams, Jonathan, (probalily Framingham). Private, Capt. Micajah Gleason's co., 
 which marched on the alarm of April 19, 1775, to Concord ; service, 2 days. 
 
-Adajis, Jonathan, Alford. Drummer, Capt. Bacon's co.. Col. Fellows's regt. ; muster 
+Adams, Jonathan, Alford. Drummer, Capt. Bacon's co.. Col. Fellows's regt. ; muster 
 roll dated Aug. 1, 1775; enlisted May 8, 1775; serv-ice, 3 mos. 1 day; also, com- 
 pany return dated Dorchester, Oct. 6, 1775. 
 
@@ -3949,7 +3914,7 @@ Island.
 Adams, Jonathan, Medway. Captain, list of men in service at various times sub- 
 sequent to April 19, 1775, dated April 13, 1778. 
 
-Adajis, Jonathan. Private, Capt. Thomas Cowdin's co.. Col. Samuel Denny's regt.; 
+Adams, Jonathan. Private, Capt. Thomas Cowdin's co.. Col. Samuel Denny's regt.; 
 enlisted Nov. 1, 1779; discharged Nov. 23, 1779; service, 1 mo. 2 days; enlist- 
 ment, 3 months ; company raised to reinforce Continental Army at New York. 
 
@@ -3989,13 +3954,13 @@ need of blankets; receipted July 25, 1775.
 Adams, Joseph. Capt. Theodore Bliss's co.. Col. John Paterson's (26th) regt.; order 
 for liountv coat or its equivalent in money, dated Dec. 20, 1775. 
 
-Adajis, Joseph, Pepperell (also given Dunstaljle). Private, Capt. Ephraim Corey's 
+Adams, Joseph, Pepperell (also given Dunstaljle). Private, Capt. Ephraim Corey's 
 CO., Col. William Prescott's regt.; muster roll dated Aug. 1, 1775; enlisted May 
 6, 1775; service, 87 days; also, company return dated Cambridge, Oct. 7, 1775; 
 also, order for bount.y coat or its equivalent in money, dated Camp at Cambridge, 
 Oct. 31, 1775. 
 
-Adajis, Joseph. Corporal, Capt. Samuel Fisher's co.. Col. Ephraim Wheelock's regt. ; 
+Adams, Joseph. Corporal, Capt. Samuel Fisher's co.. Col. Ephraim Wheelock's regt. ; 
 enlisted Dec. 8, 1776; discharged Jan. 1, 1777; service, 23 days, on an alarm at 
 Rhode Island ; marched to Warwick, R. I. 
 
@@ -4020,7 +3985,6 @@ marched to reinforce Northern armj'.
 
 
 
-IN THE WAR OF THE REVOLUTION. 59 
 
 Adams, Joseph. 2d Lieutenant, ship "Hancock;" list of prisoners confined in bar- 
 racks at Halifax, appearing in a letter from Edward Brooks to Hon. James 
@@ -4157,7 +4121,6 @@ of men raised for the 6 months service and returned by Brig. Gen. Paterson as
 
 
 
-IN THE WAR OF THE REVOLUTION. 61 
 
 Adams, Joseph, continued. 
 
@@ -4235,7 +4198,7 @@ Capt. Bartlett's co.. Col. Wesson's regt. ; also, Private, Lieut. Col. Millen's 
 
 Col. James Wesson's regt.; Continental Army pay accounts for service from 
 March 18, 1778, to Dec. 31, 1779; also, Corporal, Capt. Samuel Carr's co.. Col. 
-Wesson's regt. ; Continental Army paj' accounts for service from Jan. 1, 1780, to 
+Wesson's regt. ; Continental Army pay' accounts for service from Jan. 1, 1780, to 
 Dec. 31, 1780; also, descriptive list of enlisted men; birthplace, Egremont; age, 
 22yrs. ; stature, 5 ft. 9 in. ; complexion, dark ; hair, dark; occupation, husband- 
 man; enlisted Nov., 1779. by Capt. Carr at West Point; joined Capt. Samuel 
@@ -4295,7 +4258,6 @@ March, 1781, dated West Point; reported transferred to Capt. Leonard Blocker's
 
 
 
-IN THE WAR OF THE REVOLUTION. 63 
 
 AuAMS, Mathew. 2d Major, Col. Beriah Norton's (Dukes Co.) regt. ; list of officers 
 of Mass. militia; commissioned Feb. 1, 1776; reported Uriah Tilton chosen in 
@@ -4430,7 +4392,6 @@ vice, 24 days; enlistment, 3 months ; muster roll dated Rutland, Aug. 2, 1779.
 
 
 
-IN. THE WAR OF THE REVOLUTION. 65 
 
 Adasis, Nathax. Private, Capt. Adam Henry's co. of guards; enlisted Feb. 2, 1779; 
 discharged April 4, 1779; service, 2 mos. 3 days; company detached from militia 
@@ -4514,7 +4475,7 @@ Elisha Ilinman ; descriptive list of officers and crew, dated Dec. 9, 1780 ; age
 Adams, Nathaniel. Ship "Franklin," commanded by Capt. Allen Ilallet; list of 
 officers and crew, dated Boston, June 20, 1781. 
 
-Ada>is, Nehemiah, Gloucester. Private, Capt. Gideon Parker's co.. Col. Moses 
+Adams, Nehemiah, Gloucester. Private, Capt. Gideon Parker's co.. Col. Moses 
 Little's regt.; receipt for advance pay dated Cambridge, July 2, 1775; also, 
 muster roll dated Aug. 1, 1775; enlisted June 7, 1775; service, 1 mo. 27 days; 
 also, company return dated Oct. 8, 1775 ; also. Corporal ; return of men in service 
@@ -4563,7 +4524,6 @@ ducted to camp by Capt. Davis.
 
 
 
-IN THE WAR OF THE REVOLUTION. 67 
 
 Adams, Obed. Private, Capt. Ebenezer Jenkins's co., Col. Freeman's regt. ; enlisted 
 Sept. 6, 1778; discharged Sept. 14, 1778; service, 8 days, at Falmouth and 
@@ -4572,7 +4532,7 @@ Dartmouth.
 Adams, Oliver, Chelmsford. List of men in Col. Baldwin's regt., May 1, 1775; also. 
 Private, Capt. John Ford's (Volunteer) co., Col. Jonathan Reed's regt.; enlisted 
 Sept. 27, 1777; discharged Oct. 20, 1777; service, 23 days; marched to reinforce 
-Northern armj*. 
+Northern army.
 
 Adams, Oliver, Newbury. Private, Capt. Jeremiah Putnam's co., Col. Nathaniel 
 Wade's regt. ; enlisted June .'), 1778 ; service, 3 mos. 2 days, on an alarm at Rhode 
@@ -4699,8 +4659,6 @@ regt.; enlisted July 18, 1780; discharged Oct. 23, 1780; service, 3 mos. 10 days
 marched to reinforce Continental Army ; enlistment, 3 months. 
 
 
-
-IN THE WAR OF TIIP: REVOLUTION. 69 
 
 Adams, Peter, Townsend. Private, Capt. John Hartwell's co.. Col. Dike's regt. ; 
 return of men in service from Dec. 14, 1776, to March 1, 1777; also, descriptive 
@@ -4834,7 +4792,6 @@ pay accounts for service from Feb. 1, 1777, to March 6, 1778 ; reported died Mar
 
 
 
-IN THE WAR OF THE REVOLUTION^. 71 
 
 Adams, Richard. Captain, 9th co., Col. "NVheatoii's (4th Lincoln Co.) regt. ; list of 
 officers of Mass. militia ; commissioned July 2, 1778. 
@@ -4973,8 +4930,6 @@ Dec. 4, 1777.
 
 
 
-IN THE WAR OF THi: REVOLUTION. 73 
-
 Adams, Samuel. Private, Capt. Jesse Roe's co. of Artillery artificers, under Brig. 
 Gen. Henry Knox ; muster rolls for Nov. and Dec, 1777 ; also, Capt. Christopher 
 Beackley's co. of Artillery artificers, Col. Benjamin Flower's corps, under com- 
@@ -5103,9 +5058,6 @@ between Nov. 20, 1782, and Feb. 10, 1783.
 
 
 
-IN THE WAR OF THE REVOLUTION. 75 
-
-
 
 Adams, Scipio, Shrewsbury. Return of men enlisted into Continental Army from 
 Capt. Asa Rice's co., 6th Worcester Co. regt., dated Dec. 1.5, 1777; joined Capt. 
@@ -5185,7 +5137,7 @@ to Dec. 31, 1779; also, Continental Army pay accounts for service from Jan. 1,
 1780, to May lo, 1780. 
 
 Adams, Solomon. Private, Capt. Adams Bailey's co., Col. John Bailey's (later Sprout's 
-2d) regt.; enlisted Jul_v 10, 1780; enlistment, 6 months; reported deserted Dec. 
+2d) regt.; enlisted July 10, 1780; enlistment, 6 months; reported deserted Dec. 
 5, 1780. 
 
 Adams, Stephen, Gorham. Private, Capt. Hart Williams's co., which marched April 
@@ -5210,7 +5162,7 @@ Adams, Stephen. Private, Capt. Oliver Titcomb's co., Col. Cogswell's regt. ; enl
 Oct. 7, 1778; discharged Dec. 31, 1778; service, 2 mos. 27 days ; company detached 
 to fortify a post at Boston. 
 
-Adams, Stephen. Private, Capt. Tliomas Hodsdon's co.. Col. Thomas Poor's regt.; 
+Adams, Stephen. Private, Capt. Thomas Hodsdon's co.. Col. Thomas Poor's regt.; 
 enlisted May 24, 1778; discharged Feb. 12, 1779; service, 9 mos. 8 days; enlist- 
 ment, 8 months ; roll dated Berwick ; also, pay rolls for June-Sept., 1778, dated 
 West Point; also, pay rolls for Dec, 1778, and Jan., 1779, dated King's Ferry. 
@@ -5244,7 +5196,6 @@ also, Capt. Curtis's co.. Col. James Cargill's regt. ; enlisted Aug. 9, 1775; se
 
 
 
-m THE WAR OF THE REVOLUTION. 77 
 
 Adams, Thomas, Charlestown, No. 4. Corporal, Capt. Seth Murray's co., Col. Benja- 
 min Rucr£rles Woodbridge's (25111) vegt. ; receipt for advance pay dated Cambridge, 
@@ -5253,14 +5204,14 @@ June 29, 1775 ; also, muster roll dated Aug. 1, 1775 ; enlisted May 2, 1775 ; se
 also, order for bounty coat or its equivalent in money, dated Camp at Cambridge, 
 Oct. 25, 1775. 
 
-Adajis, Thomas, Chelmsford. Private, Col. Moses Parker's co., commanded by Lieut. 
+Adams, Thomas, Chelmsford. Private, Col. Moses Parker's co., commanded by Lieut. 
 Benjamin Walker, which marched on the alarm of April 19, 1775 ; service, 9 days ; 
 also, Capt. Benjamin Walker's co., Col. Ebenezer Bridge's (27th) regt. ; receipt 
 for advance pay dated Cambridge, June 24, 1775 ; also, company return [prob- 
 ably Oct., 1775] ; also, order for bounty coat or its equivalent in money, dated 
 Cambridge, Dec. 25, 1775. 
 
-Adajis, Thomas, Harpswell. Ensign, Capt. AVinthrop Baston's co. ; enlisted Feb. 1, 
+Adams, Thomas, Harpswell. Ensign, Capt. AVinthrop Baston's co. ; enlisted Feb. 1, 
 
 [company known to have been raised in Feb., 177(5, for 2 months service 
 
@@ -5298,7 +5249,7 @@ issued by Lieut. Baxter, May 8, 1777; reported " vacant."
 Adams, Thomas. Private, Capt. Abijah Lamb's co.. Col. Cushing's regt. ; enlisted 
 Aug. 15, 1777; discharged Oct. 23, 1777; service, 2 mos. 18 days. 
 
-Adajis, Thomas. Private, Capt. Samuel Farrar's co.. Col. Reed's regt. ; enlisted Sept. 
+Adams, Thomas. Private, Capt. Samuel Farrar's co.. Col. Reed's regt. ; enlisted Sept. 
 29, 1777 ; discharged Nov. 7, 1777 ; service, 1 mo. 10 days ; company drafted from 
 Col. Eleazer Brooks's regt., to reinforce Northern army under Gen. Gates. 
 
@@ -5367,7 +5318,7 @@ Adams, Thomas. Private, Capt. Jeremiah Ilickok's co.. Col. Elisha Porter's (Berk
 shire Co.) regt., commanded by Lieut. Col. Sears ; enlisted Aug. 6, 1781 ; dis- 
 charged Nov. 8, 1781 ; service, 3 mos. 7 days; enlistment, 3 months. 
 
-Adajis, Thomas, Lexington. List of men detached from Capt. Bridge's or Capt. 
+Adams, Thomas, Lexington. List of men detached from Capt. Bridge's or Capt. 
 Brown's co.. Col. Brooks's regt., to relieve guards at Cambridge. 
 
 Adams, Timothy, Chelmsford. List of men in Col. Baldwin's regt.. May 1, 177i5. 
@@ -5383,7 +5334,6 @@ discharged March 16, 1777 ; service, 3 mos. 1.5 days.
 
 
 
-IN THE WAR OF THE REVOLUTION. 79 
 
 Adams, Timothy. Private, Capt. John Ford's (Volunteer) co.. Col. Jonathan Reed's 
 regt. ; enlisted Sept. 27, 1777; discharged Nov. 8, 1777; service, 1 mo. 13 days; 
@@ -5393,8 +5343,8 @@ Adams, Timothy. Private, Capt. Joshua Parker's co., Col. Robinson's regt. ; enli
 Sept. 15, 1777; discharged Jan. 1, 1778; service, 3 mos. 16 days, on an alarm at 
 Rhode Island. 
 
-Adajis, Timothy', Chelmsford. Descriptive list of enlisted men ; Capt. John Ford's 
-CO., Col. Ebenezer Bridge's regt. ; age, 18 jts. ; stature, 5 ft. 6 in. ; complexion, 
+Adams, Timothy', Chelmsford. Descriptive list of enlisted men ; Capt. John Ford's 
+CO., Col. Ebenezer Bridge's regt. ; age, 18 yrs. ; stature, 5 ft. 6 in. ; complexion, 
 light ; occupation, farmer ; enlisted April 29, 1775 ; also. Private, Capt. Ford's CO., 
 Col. Bridge's (27th) cegt ; muster roll dated Aug. 1, 1775; enlisted April 29, 1775; 
 service, 3 mos. 10 days; also, company return dated Sept. 25, 1775; also, Capt. 
@@ -5495,7 +5445,7 @@ Col. Jonathan Bass's regt. ; enlisted June 13, 1776 ; service, 5 days ; company
 assembled to drive the British ships out of Boston harbor. 
 
 Adams, William. Corporal, Capt. Samuel Wolcott's co.. Col. Hopkins's regt. ; ser- 
-\\c&, 16 days, between July 16, 1776, and Aug. 5, 1776 ; marched to the Highlands, 
+vce, 16 days, between July 16, 1776, and Aug. 5, 1776 ; marched to the Highlands, 
 N. Y. Roll sworn to in Berkshire Co. 
 
 Adams, William. List of men in Col. Wheelock's Orderly Book, dated Headquarters, 
@@ -5504,7 +5454,7 @@ brigade, Maj. Duffe, President, for desertion; i)leaded guilty, and was sentence
 to 39 lashes on bare back ; served in Capt. Adams's co.. Col. Poor's regt. 
 
 Adams, William. Private; list of men returned as serving on main guard under 
-Lieut. Col. I>oammi Baldwin, June 22, 1775; also, list of men not in Conti- 
+Lieut. Col. Loammi Baldwin, June 22, 1775; also, list of men not in Conti- 
 nental service, enlisted by Capt. Thomas Mighill, Col. Baldwin's regt., Jan. 1, 
 1776, for the year 1776, dated York; also, Capt. Mighill's co.. Col. Baldwin's 
 (26th) regt. ; pay abstracts for Jan.-May, 1776 ; also, pay abstract for June, 1776, 
@@ -5518,7 +5468,6 @@ vice from Dec. 1, 1776.
 
 
 
-IN THE WAR OF THE REVOLUTION. 81 
 
 Adams, William. Sergeant, Capt. Samuel Fisher's co., Col. Ephraim "Wheelock'a 
 regt., Suffolk Co. brigade; enlisted April 21, 1777; discharged May 13, 1777; ser- 
@@ -5653,13 +5602,12 @@ ment, during war.
 
 
 
-IX THE WAR OF THE REVOLUTION. 83 
 
 Adams, William. Descriptive list of officers and crew of ship " Aurora" (privateer), 
 commanded b.v Capt. David Porter, dated Boston, June 16, 1781 ; age, 17 yrs. ; 
 stature, 4 ft. 10 in. 
 
-AuAMs, William, Boston. Tailor, ship "Franklin," commanded lj_v Capt. Allen 
+AuAMs, William, Boston. Tailor, ship "Franklin," commanded by Capt. Allen 
 Ilallet; descriptive list of officers and crew, dated June 20, 1781 ; age, 22 yrs. ; 
 complexion, light. 
 
@@ -5733,7 +5681,7 @@ pay roll for service from July 31, 1778, to Sept. 1, 1778, 1 mo.
 Addajis, Ahel, Lincoln. Private, Capt. AVilliam Smith's co., Col. Abijah Pierce's 
 regt., which marched on the alarm of April 1!>, 177"); service, 5 days. 
 
-Addams, Abel. Private, Capt. Reul>en Dickinson's co. ; list of men returned as serv- 
+Addams, Abel. Private, Capt. Reuben Dickinson's co. ; list of men returned as serv- 
 ing on picket guard. May 23, 177.'), under Maj. Lakhviii. 
 
 ADDA3IS, Abel. Private, Capt. Zachariah Fitch's co., Col. Samuel Brewer's regt. ; 
@@ -5789,9 +5737,6 @@ Co.) regt.; service, 3 days, on an alarm at Bennington, in Aug., 1777.
 Addams, James. Private, Capt. Nathan Smith's co.. Col. Jacobs's regt.; pay roll for 
 Nov., 1778; service, 1 mo. 
 
-
-
-IN THE WAR OF THE REVOLUTION. 85 
 
 
 
@@ -5935,8 +5880,6 @@ Addisox, . [This name also appears under the form of Adderson, Adison.]
 
 
 
-IN THE WAR OF THE REVOLUTION. 87 
-
 Addison, Thomas. Private, Col. Benjamin Tapper's (10th) regt. ; pay rolls for ser- 
 vice from July 1, 1781, to April 10, 1782, 9 mos. 10 days; reported deserted April 
 10, 1782. 
@@ -6069,8 +6012,6 @@ Capt. Gideon Henfield, sworn to May 23, 1781 ; also, petition dated Boston, Apri
 April 19, 1781. 
 
 
-
-m THE WAR OF THE REVOLUTION. 89 
 
 Adkixson, William. Private, Capt. John Williams's co., Col. Joseph Vose's (1st) 
 regt. ; muster roll for Aug., 1781, dated Camp Peekskill; enlisted March 15, 
@@ -6206,8 +6147,6 @@ pay roll for 2 days service subsequent to March 10, 1776.
 
 
 
-IN THE WAR OF THE REVOLUTION. 91 
-
 Agar, Jonathan. Sergeant, Capt. Theophilus Wilder's co.. Col. Benjamin Gill's regt. ; 
 enlisted Aug. 24, 1777; discharged Nov. 29, 1777; service, 3 mos. 19 days, in 
 Northern department. 
@@ -6340,7 +6279,6 @@ Bristol Co.) regt.; enlisted Aug. 3, 1780; discharged Aug. 8, 1780; service,
 
 
 
-IX THE WAR OF THE REVOLUTION. 93 
 
 Aiken, Israel, Hardwick. List of men mustered in Worcester Co. by Thomas Xew- 
 hall. Muster Master; Capt. Pace's co., Col. Converse's regt. ; mustered May 
@@ -6474,7 +6412,6 @@ promoted to Gunner, Aug. 1, 1781 ; also. Gunner; muster roll for Sept., 1781.
 
 
 
-IN THE WAR OF THE REVOLUTION. 95 
 
 Air, John, Boston. Private, Capt. HafBeld White's co., Col. Rufus Putnam's (5th) 
 regt. ; Continental Army pay accounts for service from March 11, 1777, to Dec. 
@@ -6568,7 +6505,7 @@ Private; enlistment, during war; also, muster return dated Albany, Feb. 9,
 1778; also, muster roll for Feb. and March, 1781, dated West Point. 
 
 AiRT, Joseph, Barnstable. Private, Col. Sherburne's (later Henry Jackson's) regt.; 
-Continental Army paj' accounts for service from July 1, 1777, to Aug. 2, 1777; 
+Continental Army pay' accounts for service from July 1, 1777, to Aug. 2, 1777; 
 reported deserted Aug. 2, 1777. 
 
 Airy, N.vthaniei,, Athol. Private, Capt. William Warner's co.. Col. J. Whitney's 
@@ -6614,7 +6551,6 @@ money, dated Fort No. 1, Nov. 28, 1775.
 
 
 
-IN THE WAR OF THE REVOLUTION. 97 
 
 Akermax, Williasi, Bridgewater. Return of men enlisted into Continental Army 
 from Capt. Abram Washburn's co., 3d riymoutli Co. regt., dated Nov. 7, 1777 ; 
@@ -6753,7 +6689,6 @@ and Capt. Coolidge."
 
 
 
-IX THE WAR OF THE REVOLUTION. 99 
 
 Albe, Benjamix. Private, Capt. Israel Davis's co. ; enlisted June 1, 1776; discharged 
 Sept. 1, 1776; service, 3 raos., at Boothbay. 
@@ -6837,7 +6772,7 @@ Albee, Ichabod, Mendon. Private, Capt. Benjamin Richardson's co.. Col. Dike's
 regt. ; pay aljstract for travel allowance to Dorchester Heights, dated Nov. 28, 
 1776; credited with 2 days allowance; also, Capt. Samuel Baldwin's co.. Col. 
 Dike's regt.; return of men in service from Dec. 1, 1776, to March 1, 1777; also, 
-paj- abstract for gun and blanket money, dated Boston, March 31, 1777 ; reported 
+pay- abstract for gun and blanket money, dated Boston, March 31, 1777 ; reported 
 in service from time of marching to Roxbury, in Aug., 1776. 
 
 Albee, Ichabod. Private, Capt. Philip Ammidon's co.. Col. Nathan Tyler's regt.; 
@@ -6891,7 +6826,6 @@ Albee, John, Mendon. Captain of company which marched on the alarm of April
 
 
 
-m THE WAR OF THE REVOLUTION. 101 
 
 Albee, John, Medway. Private, Lieut. Moses Adams's co., Col. John Smith's regt., 
 under command of Maj. J. Fuller, which marched on the alarms of A\m[ 19 and 
@@ -7027,7 +6961,6 @@ given] .
 
 
 
-IX THE WAR OF THE REVOLUTION. 103 
 
 Albert, Jonathan. Private, Capt. Hazeltine's co. ; pay abstract for guns detained in 
 1775. 
@@ -7169,7 +7102,6 @@ John Brooks's (7th) regt. ; enlistment, 3 years.
 
 
 
-IN THE WAR OF THE REVOLUTION. 105 
 
 AxDEN, Abxer, Middleborough. Private, Capt. Job Peirce's co., Col. Theophilus Cot- 
 ton's (Plymouth Co.) regt. ; enlisted Oct. 1, 1777 ; discharged Nov. 1, 1777 ; service, 
@@ -7227,7 +7159,7 @@ enlistment, 3 months; also. Private, Capt. Isaac Newton's co.. Col. S. Mm-ray's
 2 mos. 29 days ; enlistment, 3 months ; company raised to reinforce Continental 
 Army. 
 
-Aldex, Bexjamix. Private, Capt. Abram Washburn's co., Col. Jolm Cushing's regt. ; 
+Aldex, Benjamix. Private, Capt. Abram Washburn's co., Col. Jolm Cushing's regt. ; 
 enlisted Sept. 20, 1776 ; service, 59.^ days, on an alarm at Rhode Island ; stationed 
 at Newport, R. I. Roll dated Bridgewater. 
 
@@ -7304,7 +7236,6 @@ White's CO., Col. Elicnezer White's regt.; enlisted Aug. 1, 1780; discharged Aug
 
 
 
-IX THE WAR OF THE REVOLUTION. 107 
 
 
 
@@ -7433,7 +7364,6 @@ age, 16 yrs.; stature, 5 ft. o in.; complexion, light; hair, light; occupation.
 
 
 
-IN THE WAR OF THE REVOLUTION. 109 
 
 Alden, John, continued. 
 
@@ -7567,7 +7497,6 @@ abstract for rations dated Camp near New York, Aug. 9, 1776.
 
 
 
-IN THE AVAR OF THE REVOLUTION. Ill 
 
 Aldkn, Simeon. Private, Capt. Snell's co., Col. Mitchel's regt. ; enlisted Dec. 8, 1776; 
 discharged Dec. 24, 1776 ; service, 16 days, on an alarm at Providence, 11. I. 
@@ -7580,7 +7509,7 @@ Theophilus Wilder's co.. Col. Dike's regt. ; return of men in service from Jan. 
 3 days, on an alarm at Rhode Island ; marched from Abington to Tiverton, R. I. ; 
 also, Capt. Luke Bicknell's co., Lieut. Col. E. Putnam's (Plymouth Co.) regt.; 
 enlisted Sept. 3, 1781; discharged Dec. 3, 1781; service, 3 mos. 13 days; enlist- 
-ment, 3 months ;_company raised to join army under Gen. Washington, at West 
+ment, 3 months; company raised to join army under Gen. Washington, at West 
 Point. 
 
 Alden, Simeon, Jr. Private, Lieut. Benjamin Bates's co., Maj. Eliphalet Cary's 
@@ -7711,7 +7640,6 @@ Island. Roll dated Uxbridge.
 
 
 
-IN THE WAR OF THE REVOLUTION. 113 
 
 Aldkich, Amasa. Private, Capt. Thomas Marshall Baker's co., Col. Samuel Denny's 
 regt. ; enlisted Oct. 23, 1779; discharged Nov. 23, 1779; service, 1 mo. 11 days; 
@@ -7729,7 +7657,7 @@ Aldrich, Augustavis. Private, Capt. Peter Penniman's co., Col. "Wood's regt. ;
 enlisted AprillS, 1777; discharged May 7, 1777; service, 21 days, on an alarm at 
 Rhode Island. 
 
-Aldrich, Bexjamix, Uxbridge. Descriptive list of men raised to reinforce Continental 
+Aldrich, Benjamix, Uxbridge. Descriptive list of men raised to reinforce Continental 
 Army for the term of 6 months, agreeable to resolve of June 5, 1780 ; age, 21 yrs. ; 
 stature, 5 ft. 7 in.; complexion, light; arrived at Springfield July 21, 1780; 
 marched to camp July 21, 1780, under command of Capt. Isaac Pope; also, pay 
@@ -7847,7 +7775,6 @@ on or before Aug. 15, 1777.
 
 
 
-IN THE WAR OF THE REVOLUTIOX. 115 
 
 Aldrich, Joseph, Jr. Private, Capt. Joshua White's co.. Col. Ebenezer Sprout's 
 regt. ; enlisted Dec. 8, 1776; discharged Dec. 20, 1776; service, 12 days; marched 
@@ -7860,7 +7787,7 @@ Aldrich, Levi, Mendon. Ensign, Capt. Joseph Daniels's (3d) co., which marched
 on the alarm of April 19, 1775, to Roxbury; service, 8 days; reported enlisted 
 into the army April 27, 1775; also, 1st Lieutenant, Capt. Andrew Peters's co., 
 Col. Joseph Read's regt.; list of officers in camp at Roxbury, May 18, 1775; 
-also, muster roll_ dated Aug. 1, 1775; enlisted April 26, 1775; service, 3 mos. 13 
+also, muster roll  dated Aug. 1, 1775; enlisted April 26, 1775; service, 3 mos. 13 
 days ; also, company return dated Roxbury, Sept. 25, 1775. 
 
 Aldrich, Levi, Jr. Private, Capt. Peter Penniman's co., Lieut. Col. Nathan Tyler's 
@@ -7982,7 +7909,6 @@ Rhode Island.
 
 
 
-IN THE WAR OF THE REVOLUTION. 117 
 
 Aluhich, "William, Bridirewater. Private, Capt. John Porter's co.. Col. Paul Dudley 
 Sarjient's regt. ; muster roll dated Aujr. 1, 177.'); enlisted Jul}' 7, 1775; service, 1 
@@ -8119,9 +8045,8 @@ Holbrook's co., 4th regt.; enlisted Jan. 1, 1780; enlistment, during war.
 
 
 
-IX THE WAR OF THE REVOLUTIOX. 119 
 
-Alex, Bexjamix. Dartmouth. Descriptive list of enlisted men dated Oct. 29, 1779; 
+Alex, Benjamix. Dartmouth. Descriptive list of enlisted men dated Oct. 29, 1779; 
 16th CO., Col. Hathaway's reijt. ; a!,'e, 39 yrs. ; stature, 5 ft. 11 in.; complexion, 
 liirht; hair, red; eyes, blue ; residence, Dartmouth ; mustered by James Leonard, 
 Muster Master; enlistment, 9 months from time of arrival at Sprinj^field. 
@@ -8260,7 +8185,6 @@ May's (6th) co.. Col. John Daggett's regt. ; age, 23 yrs. ; stature, 5 ft. 6 in.
 
 
 
-m THE WAR OF THE REVOLUTION. 121 
 
 Alexander, Henry, continued. 
 
@@ -8335,7 +8259,7 @@ Alexandeu, John. Private, Capt. Seth Murray's co., Col. Ezra May's regt. ; enlis
 Sept. 20, 1777 ; discharged Oct. 14, 1777 ; service, 1 mo. ; marched on an expedi- 
 tion to Saratoga. 
 
-Alexandku, John. Corporal, Capt. Jolin Tliompson's co., Col. Porter's (Hampshire 
+Alexandku, John. Corporal, Capt. Jolin Thompson's co., Col. Porter's (Hampshire 
 Co.) regt. ; enlisted Sept. •2.'3, 1777 ; discharged Oct. 17, 1777 ; service, 1 mo. 1 day ; 
 marched on an alarm to reinforce Northern army under Maj. Gen. Gates. 
 
@@ -8395,7 +8319,6 @@ reported furloughed April 11, 1779.
 
 
 
-IN THE WAR OF THE REVOLUTION. 123 
 
 Alexaxder, Peter. Private, Capt. Jonathan Danforth's co., Col. Asa Whitcoinh's 
 reiit. ; muster roll dated Camp at Ticonderoga, Nov. 27, 1776; enlisted April 1, 
@@ -8403,7 +8326,7 @@ reiit. ; muster roll dated Camp at Ticonderoga, Nov. 27, 1776; enlisted April 1,
 
 Alexander, Peter, Brimfield. Private, Capt. Sylvanus Walker's co.. Col. Danielson's 
 regt. ; company return [prohaljly Oct., 177.')] ; also, Capt. William Toogood's (.5th) 
-CO., Col. Thomas Nixon's regt. ; Continental Army paj- accounts for service from 
+CO., Col. Thomas Nixon's regt. ; Continental Army pay- accounts for service from 
 March 19, 1777, to Dec. 31, 1779; also, return of men in camp on or before Aug. 
 15, 1777, dated Camp at Peekskill, Feb. 16, 1779; also, muster roll for May, 1779, 
 dated Highlands; reported sick in hospital at Fishkill; also, Capt. Benjamin 
@@ -8532,8 +8455,6 @@ residence. Ward ; mustered by Thomas Newhall, April 24, 1780.
 
 
 
-IX THE WAR OF TUt: REVOLUTION. 125 
-
 Alexander, William. Seaman, ship "Protector," commanded bj- Capt. John F. 
 Williams; engaged March 5, 1780; discharged Aug. 17, 1780; service, 5 mos. 12 
 da^'S. 
@@ -8624,7 +8545,7 @@ ment; also, receipt for equipments dated Falmouth, Dec. 1, 1781.
 Alford, Johx Hall, Boston. Private, Capt. William Wyman's co.. Col. Patterson's 
 regt.; muster roll dated Aug. 1, 1775; enlisted June 15, 1775; service, 1 mo. 18 
 days ; also, company return [probably Oct., 1775] ; also. Sergeant, Capt. John 
-Callender's co.. Col. John Crane's (Artillery) regt. ; Continental Army paj- ac- 
+Callender's co.. Col. John Crane's (Artillery) regt. ; Continental Army pay- ac- 
 counts for service from March 10, 1777, to Dec. 31, 1779; residence, Boston; 
 credited to town of Roxburj' ; enlistment, 3 years or during war ; also, muster roll 
 for Oct., 1777; reported on command at lied Bank; also, muster rolls for Nov. 
@@ -8670,7 +8591,6 @@ stract for mileage, etc., dated Castle Island, Aug. 13, 1776.
 
 
 
-IN THE WAR OF THE REVOLUTION. 127 
 
 Alger, Benjamin. Private, Capt. John Ames's co., Maj. Eliphalet Carey's regt. ; en- 
 listed July 30, 1780; discharged Aug. 9, 1780; service, 11 days, on an alarm at 
@@ -8688,7 +8608,7 @@ muster roll dated Aug. 1, 1775; enlisted May 3, 1775; service, 3 mos. 6 days;
 also, Capt. Lothrop's Co., Gen. John Thomas's regt. ; company return dated Rox- 
 Iniry, Oct. 6, 1775; also, order for bounty coat or its equivalent in money, dated 
 Roxljury, Dec. 6, 1775 ; also, Corporal, Capt. Amasa Soper's co., Col. Thomas 
-Marshall's regt. ; paj' rolls for service from date of enlistment, June 26, 1776, to 
+Marshall's regt. ; pay' rolls for service from date of enlistment, June 26, 1776, to 
 Nov. 1, 1776; also, pay abstract for travel allowance, etc., dated Castle Island, 
 Aug. 13, 1776; also, Capt. John Ames's co.. Col. Edward Mitchell's regt.; en- 
 listed Dec. 9, 1776 ; discharged Dec. 24, 1776 ; service, 15 daj-s, on an alarm at 
@@ -8804,7 +8724,6 @@ July 27, 1778.
 
 
 
-IX THE WAR OF THE REVOLUTIOX. 129 
 
 Alger, Preserved. Private, Capt. Ezra Whipple's co., Col. Benjamin Simonds's 
 (Berkshire Co.) regt. ; enlisted Oct. 14, 1780; discharged Oct. 19, 1780; service, 
@@ -8942,7 +8861,6 @@ ment; return dated Machias, Oct. 6, 1778.
 
 
 
-IX THE WAR OF THE REVOLUTION. 131 
 
 Allan, John. Seaman, brig "Hazard," commanded by Capt. John F. "Williams; 
 engaged Dec. 2, 1778; discharged April 20, 1779; service, 4 mos. 18 days; roll 
@@ -9084,7 +9002,6 @@ nam's regt. ; enlistment, 3 years.
 
 
 
-IN THE WAR OF THE REVOLUTION. 133 
 
 Alldridge, Joseph. Private, Capt. Joshua White's co., Col. Ebenezer Sprout's rest. ; 
 enlisted May 6, 1778; discharged May 9, 1778; enlisted Sept. fi, 1778; discharged 
@@ -9205,7 +9122,7 @@ Allen, Abijah. Private, Capt. Joseph Lovell's Indei)endent co., drafted from the
 regt. ; service, 22 days, at Warwick, R. I., Dec. 29, 1776. Roll dated Med way. 
 
 Allen, Abijah. Private, Capt. Moses French's co., Col. Joseph Palmer's regt.; ser- 
-vice, 5 days, l>etween March 4 and March 19, 1776 ; com])any reported to have 
+vice, 5 days, between March 4 and March 19, 1776 ; com])any reported to have 
 assembled at Braintree. 
 
 Allen, Abijah, Stoughton. Private, Cai)t. Ashahel Smith's co.. Col. Lemuel Robin- 
@@ -9223,7 +9140,6 @@ agreeable to resolve of June 10, 1778.
 
 
 
-IN THE WAR OF THE REVOLUTION. 135 
 
 Allex, Abijah. Sergeant, Capt. Joseph Richards's co. ; enlisted Aug. 11, 1779; ser- 
 vice, 1 mo. 3 (lays, with detachment under Capt. Samuel Fisher at Rhode Island. 
@@ -9360,7 +9276,6 @@ No. 2, Cambridge.
 
 
 
-IN THE WAR OF THE REVOLUTION. 137 
 
 Allen, Amos. Private, Capt. Amos Ellis's co.. Col. Benjamin Hawes's regt. ; enlisted 
 July 2G, 1778 ; discharged Aug. 16, 1778 ; service, 22 days, on an alarm at Rhode 
@@ -9491,15 +9406,6 @@ Nov. 28, 1776 ; also, Capt. Timothy Childs's co., Col. David Field's regt. ; enl
 Aug. 14, 1777; discharged Aug. 18, 1777; service, 4 days, on an alarm at Ben- 
 nington ; also, descriptive list of enlisted men detached from 3d and 10th cos., 5th 
 Hampshire Co. regt., as returned by Maj. David Dickinson, dated Deerfield, July 
-
-
-
-IN THE WAR OF THE REVOLUTIOX. 139 
-
-
-
-Allen, Apollos, continued. 
-
 24, 1780; age, 23 j'rs. ; stature, 5 ft. 11 in.; complexion, light; hair, light; eyes, 
 light; residence, Greenfield; joined Capt. Isaac Newton's co. ; enlistment, 3 
 months; also. Private, Capt. Isaac Newton's co.. Col. S. Murray's (Hampshire 
@@ -9633,9 +9539,8 @@ with Northern army.
 
 
 
-IX THE WAR OF THE REVOLUTIOX. 141 
 
-Allen, Bexjajiin. Capt. Edward Fett3-place, Jr.'s co. ; list of prisoners at Halifax to 
+Allen, Benjajiin. Capt. Edward Fett3-place, Jr.'s co. ; list of prisoners at Halifax to 
 be exchanged for British prisoners, dated Marbleliead, Dec. 15, 1777. 
 
 Allen, Benjamin. Seaman; list of prisoners brought to Marblehead in the cartel 
@@ -9767,13 +9672,6 @@ Allen, Daniel, Topsham. Private, Capt. George White's co., Col. Benjamin Tup-
 per's regt.; Continental Army pay accounts for service from Jan. 12, 1777, to 
 Dec. 31, 1779; also, pay roll for rations for 2 months 10 days, from .Jan. 12, 1777, 
 to time of arrival at Bennington ; also, muster roll for March, 1779, dated West 
-
-
-
-IN THE WAR OF THE REVOLUTION. 143 
-
-Allen, Daniel, continued. 
-
 Point; reported on command at the Lines; also, Lieut. Colonel's co., Col. Tup- 
 per's refit. ; Continental Army pay accounts for service from Jan. 1, 1780, to Jan. 
 12, 1780 ; reported discbarjied Jan. 12, 1780. 
@@ -9905,8 +9803,6 @@ enlisted Aug. 16, 1777; discharged Nov. 29, 1777; service, 3 mos. 25 days, in
 Nortliern department. Roll sworn to in Middlesex Co. 
 
 
-
-IN THE WAR OF THE REVOLUTION. 145 
 
 Allen, Ebexezer. Seaman; list of prisoners sent in the cartel "Silver Eel" from 
 Halifax to Boston, Oct. 18, 1778, to be exchanged. 
@@ -10041,8 +9937,6 @@ dated Aug. 1, 1775; enlisted May 24, 1775; service, 2 mos. 13 days; also, com-
 pany return [probably Oct., 1775] ; reported on command at Quebec. 
 
 
-
-IN THE WAR OF THE REVOLUTION. 147 
 
 Allen, Elijah, Dartmouth. Corporal, Capt. Thomas Kempton's co., which marched 
 April 21, 1775, in response to the alarm of April 19, 1775; service, .'i days; also, 
@@ -10184,8 +10078,6 @@ Metcalf ; roll dated Cumberland, Dec. 9, 1776.
 
 
 
-IN THE WAR OF THE REVOLUTIOX. 149 
-
 Allen, Elisha. Private, Lieut. John Dryer's co., Col. Thomas Carpenter's regt. ; en- 
 listed Dec. 8, 1776; discharged Dec. 24, 1776; sersice, 16 days, on an alarm at 
 Rhode Island ; marched from Rehoboth to Bristol, R. I. ; also, Capt. Simeon 
@@ -10320,8 +10212,6 @@ New York.
 
 
 
-IN THE WAR OF THE REVOLUTION. 151 
-
 Ai-LEN, EzEKiEL. Private, Capt. Mark Pool's co., Col. Jacob Gerrish's legt. of guards ; 
 pay abstracts for service from Nov. 12, 1777, to April 3, 1778 ; service at Charles- 
 town and Cambridge ; also, muster roll for March, 1778, dated Winter Hill. 
@@ -10422,7 +10312,7 @@ Allen, Hezekiah Peters, Dedham. Private, Capt. Caleb Champney's co., Maj.
 Nathaniel Heath's detachment of guards; enlisted July 27, 1779; discharged Oct. 
 1, 1779; service, 2 mos. 4 days, at Boston; also, Capt. Ralph Thompson's co., 
 Sutfolk Co. regt., under command of Maj. Gen. Hancock; enlisted Oct. 8, 1779; 
-discharged Nov. 10, 1779; service, 1 mo. 3 da.ys, at Castle Island; also, paj' roll 
+discharged Nov. 10, 1779; service, 1 mo. 3 da.ys, at Castle Island; also, pay' roll 
 for 6 months men raised by the town of Dedham for service in the Continental 
 Army during 1780; marched July 17, 1780; discharged Dec. 23, 1780; service, 5 
 mos. 17 days; also, return of men raised agreeable to resolve of Dec. 2, 1780; en- 
@@ -10459,7 +10349,6 @@ regt.; muster roll for April, 1776; enlisted Feb. 9, 1776.
 
 
 
-IN THE WAR OF THE REVOLUTION. 153 
 
 Ali.ex, Isaac, New Gloucester. Private, Capt. Richard Mayberry's co. of recruits, 
 Col. Ebenezer Francis's regt. ; pay abstract for travel allowance dated Dorchester, 
@@ -10591,13 +10480,6 @@ orders to march to Nantasket.
 
 Allen, Jacob, Bridgewater. Sergeant, Capt. Robert Orr's co., Col. John Bailey's regt., 
 which marched on the alarm of April 19, 1775; service, 11 days; also, Lieuten- 
-
-
-
-IN THE WAR OF THE REVOLUTIOX. 155 
-
-Allkx, Jacob, continued. 
-
 ant, Capt. James Allen's co., Col. John Bailey's (later Gen. Thomas's) regt.; 
 muster roll dated Aug. 1, 1775; enlisted May 1, 1773; service, 3 mos. 8 days; 
 commissioned May 19, 1775; also, company return dated Koxljury, Oct. 6, 1775; 
@@ -10732,7 +10614,6 @@ bount}- coat or its equivalent in money, dated Cambridge, Nov. IG, 1775.
 
 
 
-IN THE WAR OF THE REVOLUTION. 157 
 
 Allen, James. Drummer, Capt. David Kingman's co., Col. Edward Mitchell's re^.; 
 service, 6 days, on an alarm at Squantuin in March, 1776; also, Capt. Nathan 
@@ -10865,7 +10746,6 @@ alarm at Rhode Island ; enlistment, 5 months. Roll dated Boston.
 
 
 
-m THE WAR OF THE KEVOLUTION. 159 
 
 Allen, J.vmks. Receipt for bounty paid him by a committee for the town of Boston, 
 to serve in the Continental Army for the term of 3 years, dated April 1, 1782. 
@@ -10976,7 +10856,7 @@ tal Army for the term of 6 months, agreeable to resolve of June 5, 1780 ; age,
 1780; marched to camp July 31, 1780, under command of Capt. Greenleaf ; also, 
 list of men raised for the 6 months service and returned by Brig. Gen. Paterson 
 • as having passed muster, in a return dated Camp Totoway, Oct. 25, 1780; also, 
-paj' roil for G months men raised by the town of Greenfield for service in the 
+pay' roil for G months men raised by the town of Greenfield for service in the 
 Continental Army during 1780; marched Jidy 30, 1780; discharged Nov. 16, 
 1780 ; service, 3 mos. 17 days. 
 
@@ -10998,7 +10878,6 @@ allowance to Dorchester Heights, dated Nov. 28, 1776 ; service, 3 days.
 
 
 
-IN THE WAR OF THE REVOLUTION. 161 
 
 Allex, Jesse. Private, Capt. John Crawford's co., Col. James Converse's regt. ; en- 
 listed July 2;3, 1777; dischar^jed July 26, 1777; service, 4 days, on an alarm at 
@@ -11137,7 +11016,6 @@ charged Aug. 18, 1777 ; service, 4 days, on an alarm at Bennington.
 
 
 
-IN THE WAR OF THE REVOLUTION. 163 
 
 Allen, John. Lieutenant, Capt. Nathaniel Carpenter's co., Col. John Ilathaway's 
 regt. ; enlisted April 21, 1777; discharged Maj' 14, 1777; service, 23 days, on an 
@@ -11275,7 +11153,6 @@ regt., which marched on tlie alarm of April 19, 1775; service, 12 days; also, Ca
 
 
 
-IX THE WAR OF THE REVOLUTIOX. 165 
 
 Allen", John, continited. 
 
@@ -11410,7 +11287,6 @@ from June 1, 1776, to Nov. 18, 1776; stationed at Gloucester.
 
 
 
-IN THE WAR OF THE REVOLUTION. 167 
 
 Allen, John, 3d, Rehoboth. Private, Capt. Natlianiel Carpenter's and Capt. Isaac 
 Burr's CO., which marched on the alarm of Ai)ril 19, 1775 ; service, 8 days ; also, 
@@ -11479,7 +11355,7 @@ Fellows's regt., which marched April 21, 1775, in response to the alarm of April
 
 
 Allen, Jonathan, Salem. Capt. Ebenezer AVinship's co.. Col. Joliii Nixon's regt. ; 
-receipt for advance paj- dated Cainbridj^e, June 10, 1775; also, Trivate; muster 
+receipt for advance pay- dated Cainbridj^e, June 10, 1775; also, Trivate; muster 
 roll dated Aug. 1, 1775; enlisted May 3, 1775; service, 3 mos. 6 days; also, com- 
 pany return dated Sept. 30, 1775; reported went to Canada. 
 
@@ -11510,7 +11386,7 @@ erton, R. I.
 Allen, Jonathan, Medfield. I'rivate, Capt. Ephraim Chenerj-'s co., Col. John Smith's 
 regt., which marched on the alarm of April 19, 1775; service, 3 days; also, list of 
 men enrolled on alarm list taken to June 10, 1776 ; age, 50 yrs. ; also, list of men 
-who received monej* for " turns done in last wars in the days of Capt. Morse the 
+who received money for " turns done in last wars in the days of Capt. Morse the 
 1st, and Capt. Coolidge," dated Nov. 17, 1776; also, list of men drafted to rein- 
 force Continental Army, agreeable to a warrant issued May 8, 1777, by Lieut. 
 Baxter ; paid money in lieu of service ; also, list of men who marched to Rhode 
@@ -11540,13 +11416,6 @@ Jan. 24, 1778.
 
 Allen, Jonatiian. Major; list of field officers of Mass. Line; commissioned May 
 17, 1777, and confirmed by Congress Sept. 6, 1779; also, Cul. Putnuurs regt.; 
-
-
-
-IN THE WAR OF THE REVOLUTIOX. 169 
-
-Allkx, Jonathan, continued. 
-
 chosen Major in place of Ezra Newhall, promoted; commissioned June 12, 1777; 
 former rank Captain ; also, Continental Army pay accounts for service from Jan. 
 1, 1777, to Dec. 31, 1779; reported killed Jan., 1780; also, list of officers who 
@@ -11685,8 +11554,6 @@ Roll sworn to at Boston.
 
 
 
-IN THE WAR OF THE REVOLUTION. 171 
-
 Allen, Joseph. Private, Capt. Joseph Stebbins's cc. Col. David Wells's regt. ; en- 
 listed Sept. 23, 1777 ; discharged Oct. 18, 1777 ; service, 1 mo. 1 day, on an expe- 
 dition to the Northward. 
@@ -11822,7 +11689,6 @@ on an alarm at Dartmouth.
 
 
 
-IN THE WAR OF THE REVOLUTION. 173 
 
 Allen, Joshua. Private, Capt. Benjamin Bonney's co.. Col. Elisha Porter's (Hamp- 
 shire Co.) regt. ; enlisted July 21, 1779; discharged Aug. 27, 1779; service, 1 mo. 
@@ -11959,7 +11825,6 @@ pay abstract for 5 days service at Dorchester, March 4, 1776.
 
 
 
-IN THE WAR OF THE REVOLUTION. 175 
 
 Allen, Makk, Gloucester. Private, Capt. Barnabas Dodge's co.. Col. Gerrish's (later 
 Baldwin's) 38th regt. ; muster roll dated Aug. 1, 1775; enlisted May 22, 177.5; 
@@ -12091,15 +11956,6 @@ also, Capt. C. Woodbridge's co.. Col. Smith's (late Wigglesworth's) regt.; Conti
 nental Army pay accounts for service from Jan. 1, 1777, to Dec. 31, 1779; also, 
 Capt. Israel Davis's co.. Col. Wigglesworth's regt. ; muster roll for May, 1778, 
 dated Camp at Valley P"orge ; reported on command at Radnor; also, muster roll 
-
-
-
-IN' THE WAR OF THE REVOLUTION. 177 
-
-
-
-Allen, Nathan, continued. 
-
 for June, 1778, dated Camp Greenwich ; reported sick at Princeton; also, payroll 
 for Oct., 1778, dated Providence; also, descriptive list of enlisted men Ijelonging 
 to Worcester Co. ; Capt. Rich's co.. Col. Rice's regt.; age, 26 yrs.; stature, 5 ft. 7 
@@ -12116,7 +11972,7 @@ July 28, 1780; discharged July 31, 1780; service, 5 days, on an alarm at Rhode
 Island. 
 
 Allen, Nathan. Private, Capt. Thomas Mighill's co., Col. Nathaniel Wade's (Essex 
-Co.) regt.; enlisted Jul_v 5, 1780; discharged Oct. 10, 1780; service, 3 mos. 18 
+Co.) regt.; enlisted July 5, 1780; discharged Oct. 10, 1780; service, 3 mos. 18 
 days; enlistment, 3 months; company raised to reinforce Continental Army. 
 
 Allen, Nathan, Barre. Private, Capt. Jonathan Siljley's co.. Col. Luke Drury's 
@@ -12231,7 +12087,6 @@ regt.; elected Captain by company at Hanover, Dec. 26, 1776; also, Col. Jere-
 
 
 
-IN THE WAR OF THE REVOLUTION. 179 
 
 Allen, Nehemiah, continued. 
 
@@ -12362,7 +12217,6 @@ militia; commissioned May 9, 1776.
 
 
 
-IN THE WAR OF THE REVOLUTION. 181 
 
 Allen, Olivek. Private, Capt. Adam Peters's co., Maj. Seth Bullard's re^t. ; enlisted 
 July 28, 1780; discharged July 31, 1780; service, 5 days, on an alarm at Rhode 
@@ -12497,7 +12351,6 @@ Point; discharged Dec. 18, 1780.
 
 
 
-IN THE WAR OF THE REVOLUTION. 183 
 
 Allen, Philii', Attleborough. Private, Capt. Jabez Ellis's co., which marched on the 
 alarm of April 19, ITTo; service, 9 days; also, Cai)t. Jacob Ide's co. ; order for 
@@ -12575,7 +12428,7 @@ Allen, Richard. Private, Capt. John Holden's (2d) co.. Col. Christopher Greene's
 (1st Rhode Island) regt. ; muster roll for July, 1779, dated Camp at East Green- 
 wich ; enlisted May 22, 1777 ; enlistment, 3 years. 
 
-Allen, Richard. Seaman, brig " Adventure," commanded l>y Capt. James Morris ; 
+Allen, Richard. Seaman, brig " Adventure," commanded by Capt. James Morris ; 
 descriptive list of officers and crew, dated Sept. 26, 1780 ; age, 25 yrs. ; complexion, 
 mulatto ; residence, Massachusetts. 
 
@@ -12627,7 +12480,6 @@ charged Jan. 6, 1780; service, 3 mos., with guards at Springfield.
 
 
 
-IN THE WAR OF THE REVOLUTION. 185 
 
 Allex. RrssELL, Shelburne. List of men mustered for service at Claverack as re- 
 turned by Lieut. Col. David Wells, Aujc:. 3, 1780; Capt. John Long's co. ; age, 18 
@@ -12762,8 +12614,6 @@ Oct. 28, 1783.
 
 
 
-IN THE AVAR OF THE REVOLUTION. 187 
-
 Allen, Samuel. Seaman; list of prisoners returned in exchange for Britisli prisoners 
 sent to New York in tlie cartel Ijris "Favorite; " exchanged for Patrick Lairey, 
 seaman ; return made by Robert Pierpont, Commissar}-. 
@@ -12893,7 +12743,6 @@ Webb.
 
 
 
-IN THE WAR OF THE REVOLUTION. 189 
 
 Allen, Solomon. 2d Lieutenant, Capt. Daniel Pomeroy's (1st) co., 2d Hampshire 
 Co. regt. [year not given] . 
@@ -13031,7 +12880,6 @@ pany return [probably Oct., 1775] ; reported transferred to a privateer.
 
 
 
-IN THE WAR OF THE REVOLUTION. 191 
 
 Allex, Timothy, Dedham. Private, Capt. Ebenezer Battle's co., which marched on 
 the alarm of April 19, 177n, from Dedham (4th Parish) ; service, 3 days; also, 
@@ -13170,10 +13018,9 @@ mo. 4 days, at Machias.
 
 
 
-IN THE WAR OF THE REVOLUTION. 193 
 
 Allen, William. Private, Capt. Daniel Gilbert's co., Col. Cushing's regt. ; service, 
-29 days; marched from Broul<lield, July 30, 1777, to Half Moon and Beiiniiiiiton. 
+29 days; marched from Broulfield, July 30, 1777, to Half Moon and Beiiniiiiiton. 
 
 Allen, William, ReliobOth. Private, Capt. Samuel Bliss's co., which marched on 
 the alarm of April 19, 1775; service, 8 days; also, Capt. Bliss's co.. Col. Timothy 
@@ -13305,8 +13152,6 @@ also, order for bounty coat or its equivalent in money, dated Prospect Hill, Nov
 25, 1775. 
 
 
-
-IX THE WAR OF THE REVOLUTION. 195 
 
 Allen, Zoheth (also given Zeath) . Private, Lieut. John Kilburn's co.. Col. Simonds's 
 (Berkshire Co.) rest.; enlisted Oct. 13, 1780; discharged Oct. 16, 1780; service, 
@@ -13579,10 +13424,6 @@ Allin, Elijah. Private, Capt. Elias Pratt's co. ; pay roll for service from Apri
 
 
 
-IN THE WAR OF THE REVOLUTION. 199 
-
-
-
 Allin, Eliphalet. Private, Capt. Abel Mason's co., Col. Jonathan Holman's regt. ; 
 enlisted Dec. 10, 177G; discharired Jan. 20, 1777; service, 1 mo. 14 days, on an 
 alarm at Rhode Island ; stationed at Providence, R. I. 
@@ -13722,8 +13563,6 @@ return dated lloxbury, Oct. 7, 1775.
 
 
 
-IN THE WAR OF THE REVOLUTION. 201 
-
 Allin, Richard, Beverly. Seaman, ship "Pilgrim," commanded by Capt. Joseph 
 Robinson ; descriptive list of officers and crew, dated Aug. 2, 1780 ; age, 26 yrs. ; 
 stature, 5 ft. 2 in.; complexion, light; residence, Beverly. 
@@ -13855,13 +13694,6 @@ stature, 5 ft. 8 in.; complexion, dark; hair, dark; eyes, blue; residence. Deer-
 field ; joined Capt. Isaac Newton's co. ; enlistment, 3 months ; also. Private, Capt. 
 Isaac Newton's co.. Col. Seth Murray's ( Hampshire Co.) regt. ; enlisted July 19, 
 1780; discharged Oct. 10, 1780; service, 3 mos. 1 day; company raised to rein- 
-
-
-
-IX THE WAR OF THE REVOLUTIOX. 203 
-
-ALUS, Aaron", continued. 
-
 force Continental Army ; also, descriptive list of enlisted men ; age, 18 yrs. ; 
 stature, 5 ft. 8 in.; complexion, liiiht; hair, light; occupation, farmer; residence, 
 Deerfield; enlisted March 27, 1781 ; enlistment, 3 years. 
@@ -13998,8 +13830,6 @@ Jonathan Warner.
 
 
 
-IN THE WAR OF THE REVOLUTION. 205 
-
 Ally, John. Quartermaster ; receipt for rations for Col. Walker's regt., dated Rox- 
 bury, July 29, 1775. 
 
@@ -14133,9 +13963,6 @@ Alsworth, Christopher, Salem. Boy, brig •' Prospect," commanded by Capt. Josep
 Vesey ; descriptive list of officers and crew, dated June 20, 1781; age, 14 yrs.; 
 stature, 4 ft. 4 in. ; complexion, dark ; occupation, cooper; residence, Salem. 
 
-
-
-IX THE WAR OF THE REVOLUTION. 207 
 
 
 
@@ -14280,8 +14107,6 @@ service, 14 days, on an alarm at Ticonderoga.
 
 
 
-IN THE WAR OF THE REVOLUTIOX. 209 
-
 Alvokd, Daniel, Northampton. Private, Capt. Oliver Lyman's co. ; enlisted Aug. 
 17, 1777; service, 7 days; marched to East Iloosac on an alarm; also, Capt. 
 Lyman's co.. Col. Ezra May's regt. ; enlisted Sept. 20, 1777; discharged Oct. 14, 
@@ -14410,8 +14235,6 @@ marched on an alarm to East Hoosac.
 
 
 
-IN THE WAR OF THE REVOLUTION 211 
-
 Alvord, Josiah, Jr., Montague (also given Sunderland). 2d Lieutenant, Capt. Moses 
 Harvey's (5th) Montajrue co., 6th Hampshire Co. regt. ; list of officers of Mass. 
 militia ; commissioned May 7, 1776 ; also, Lieutenant, Capt. Joseph Slarrow's co., 
@@ -14539,8 +14362,6 @@ from June 27, 1777, to Dec. 31, 1779; reported deserted Jan. 1, 1780, Init retur
 and completed 3 years term; also, muster return dated Albany, Feb., 1778. 
 
 
-
-IN THE WAR OF THE REVOLUTION. 213 
 
 Alvord, William. Private, Capt. Ebenezer Strong's co., 2d Hampshire Co. regt. ; 
 pay roll for 3 days service from June lr>, 1782, to June 17, 1782. at Northampton, 
@@ -14684,8 +14505,6 @@ the alarm of April 19, 1775; service, 3 days.
 
 
 
-IN THE WAR OF THE REVOLUTION. 215 
-
 Ames, Benjamin, Andover. Sergeant, Capt. Joshua Holt's co., which marched on the 
 alarm of April 19, 177"», to Cambridi^e ; service, 1^ days. 
 
@@ -14822,13 +14641,6 @@ Ames, Elisha, Kinderhook. Return of men enlisted into Continental Army from
 Capt. Daniel Sackett's co., dated April 5, 1779; enlisted for town of Westfield; 
 joined Cajit. Jeremiah Miller's co., Col. Patterson's regt. ; enlistment, during 
 war; at«o, Private, Capt. Jeremiah Miller's co.. Col. Joseph Yose's (1st) regt.; 
-
-
-
-IX THE WAR OF TUt: REVOLUTION. 217 
-
-Ames, Elisha, continued. 
-
 Continental Army pay accounts for service from June 16, 1777, to Dec. 31, 1779; 
 also, muster roll dated Camp at Valley Forge, Jan. 6, 1778; also, muster rolls 
 for Nov. and Dec, 1778, Jan., March and April, 1770, dated Providence; also, 
@@ -14902,7 +14714,7 @@ Ames, Isa.\c. I'rivate, Capt. Auios Washburn's co., Col. Ebeuezer Sprout's regt.
 listed May 6, 1778; discharged May 7, 1778; service, '2 days, on an alarm at 
 Dartmouth. Roll dated Middleborough. 
 
-Ames, Is^vac, Middleborough (also given Plymouth). Return of men enlisted into 
+Ames, Isaac, Middleborough (also given Plymouth). Return of men enlisted into 
 Continental Army from Capt. Nehemiah Allen's CO., Col. Sprout's (4th Plymouth 
 Co.) regt., dated Feb. 19, 1778; age, '22 yrs. ; joined Capt. Wadsworth's co.. Col. 
 Bradford's regt.; enlistment, 3 years; also, Corporal, Capt. Joseph Wadsworth's 
@@ -14958,8 +14770,6 @@ enlisted Aug. 27, 1777; discharged Jan. 4, 1778 ; service, 4 mos. 8 days. Roll
 dated Providence. 
 
 
-
-m THE WAR OF THE REVOLUTION. 219 
 
 Ames, James, South Brimfleld. Private, Capt. Nehemiah May's co., Col. David Leon- 
 ard's regt. ; enlisted May 6, 1777 ; discharged July 8, 1777 ; service, 2 mos. 12 
@@ -15054,7 +14864,7 @@ A.mes, JoiSErn, Newbury. Private, Ca.\iX. Thomas Noyes's co., which marched Apri
 20, 1775, in response to the alarm of April 19, 1775, to Cambridge ; service, 4 days. 
 
 Ames, Joseph. Private, Capt. Ezra Badlam's co., Col. Loammi Baldwin's (2Gth) regt. ; 
-enlisted Dec. 25, 1775; paj* rolls for Dec, 1775-June, 1776, dated New York. 
+enlisted Dec. 25, 1775; pay rolls for Dec, 1775-June, 1776, dated New York. 
 
 Ames, Joshva. Private, Capt. Snell's co.. Col. Mitchel's regt. ; enlisted Dec. 8, 1776 ; 
 discharged Dec. 2-1, 1776; service, 16 days, on an alarm at Providence, K. I. 
@@ -15087,15 +14897,13 @@ AVest Point, by order of Col. Sprout ; also, returns of officers dated Philadeli
 Aug. 1 and Aug. 8, 1783; reported on command at New Windsor; also, return 
 of officers dated Philadelphia, Aug. 15, 1783 ; reported on command at AVest Point. 
 
-Ames, Moses. Private, Lieut. John Flint's (late Capt. Asa La^vrence's) CO., Col. 
+Ames, Moses. Private, Lieut. John Flint's (late Capt. Asa Lawrence's) CO., Col. 
 Thomas Poor's regt.; enlisted June 17, 1778; discharged Feb. 11, 1779; service, 
 8 mos. 7 days; company raised to fortify and secure passes of the North River, 
 N. Y. ; also, pay rolls for June, July and Aug., 1778, dated Fort Clinton ; also, 
 pay rolls for Sept. and Nov., 1778, dated AYest Point. 
 
 
-
-IN THE WAR OF THE REVOLUTION. 221 
 
 Ames, Moses, Groton. Private, Capt. Nathaniel Lakin's co., Col. John Robinson's 
 regt. ; enlisted July 7, 1777; enlistment to expire Jan. 1, 1778; company raised 
@@ -15226,8 +15034,6 @@ Jan. 1, 1779; service, 5 mos. 8 days, on an alarm at Rhode Island; stationed at
 East Greenwich, R. L; reported enlisted for town of Salem. 
 
 
-
-IN THE WAR OF THE REVOLUTION. 223 
 
 Ames, Spofford, Andover. Private, Lieut. Peter Poor's co., which marched on the 
 alarm of April 19, 1775, to Cambridge ; service, SiJ days ; also, Capt. Benjamin 
@@ -15363,8 +15169,6 @@ dated Providence, R. I. ; also, list of men dated North Kingston, Dec. 15, 1777.
 
 
 
-IX THE WAR OF THE REVOLUTION. 225 
-
 Ammidox, Jacob, Mendon. Private, Capt. Andrew Peters's co., Col. Joseph Read's 
 regt. ; muster roll dated Aug. 1, 177o; enlisted May 13, 1775; ser\ice, 2 mos. 24 
 days ; also, company return dated Roxbury, Sept. 25, 1775. 
@@ -15377,7 +15181,7 @@ alarm of April 19, 1775, to Roxbury ; service, 9 days ; also, 1st Lieutenant, Ca
 Samuel Cragin's (1st) co., 3d Worcester Co. regt. ; list of officers of Mass. militia ; 
 chosen by company July 9, 1776; also, Capt. Samuel Craggin's co., Lieut. Col. 
 Nathan Tyler's regt.; service, 25 days, between Dec. 8, 1776, and Jan. 21, 1777, 
-on an alarm at_Rhode Island; also, Captain, 1st co.. Col. Nathan Tyler's (3d 
+on an alarm at Rhode Island; also, Captain, 1st co.. Col. Nathan Tyler's (3d 
 Worcester Co.) regt.; list of officers of Mass. militia; commissioned Aug. 27, 
 1779; a/so, Col. Tyler's regt.; enlisted July 27, 1780; discharged Aug. 8, 1780; 
 service, 16 days, on an alarm at Rhotle Island; also, Col. Dean's regt.; enlisted 
@@ -15450,7 +15254,7 @@ the alarm of April 19, 1775 ; service, 4 days.
 Amort, John. 1st Lieutenant, Capt. Lemuel Hatch's (9th) co., 1st York Co. regt. ; list 
 of oflBcers of Mass. militia [year not given] . 
 
-Amos, . [Tliis name also appears under the form of Aamos, Amor.] 
+Amos, . [This name also appears under the form of Aamos, Amor.] 
 
 Amos, , Middieborough. List of men who received bounty for enlisting for 3 years 
 
@@ -15500,8 +15304,6 @@ Co., agreeable to resolve of April 20, 1778; enlisted for town of J'ramingham;
 enlistment, 3 years. 
 
 
-
-IN THE WAR OF THE REVOLUTION. 227 
 
 Amsbee, Abraham, Rehoboth. Private, Capt. Joseph Cole's cc, Col. John Jacobs's 
 regt. ; enlisted July 20, 1778; discharged Jan. 1, 1779; service, 5 mos. 11 days, 
@@ -15638,7 +15440,6 @@ equivalent in money, dated Camp at Winter Hill, Dec. 23, 1775.
 
 
 
-IN THE WAR OF THE REVOLUTION. 229 
 
 Ajisden, Isaac, New Braintree. Private, Capt. John Grainger's co., Col. Learned's 
 regt. ; muster roll dated Aug. 1, 1775 ; enlisted May 1, 1775 ; service, 3 mos. 1 week, 
@@ -15776,8 +15577,6 @@ at West Point; reported deserted.
 
 
 
-IN THE WAR OF THE REVOLUTION. 231 
-
 Amy, Hemax. Private, Capt. Isaac Gage's co., Lieut. Col. Joseph Webb's regt. ; en- 
 listed Sept. 29, 1781 ; reported deserted ; company detached from Col. Dana's 
 re^t. to join Continental Army for 3 months ; stationed at West Point. 
@@ -15876,7 +15675,7 @@ for bount}' coat or its equivalent in money, dated Camp at Cambridge, Dec.
 28, 1775. " 
 
 Anders, Lelbri"x. Order for wages for 1782 for service in Gth Mass. regt. ; order 
-paj'able to Elisha Sumner. 
+pay'able to Elisha Sumner. 
 
 Andersox, . [This name also appears under the form of Aanderson, Andason, 
 
@@ -15907,8 +15706,6 @@ Fellows's regt. ; muster roll dated Aug. 1, 1775; enlisted May 14, 1775; service
 23 days. [See Archelaus Anderson.] 
 
 
-
-IX THE WAR OF THE REVOLUTION. 233 
 
 Andersox, Archibald. Private, Capt. Thomas Starret's co., Col. Mason Wheaton's 
 regt. ; enlisted June 28, 1779; discharged July 5, 1779; service, 8 days, at Camden, 
@@ -16045,8 +15842,6 @@ dence ; reported on command at Newtown.
 
 
 
-m THE WAR OF THE REVOLUTION. 235 
-
 Anderson, John. Private, Capt. George Rogers's co., Col. Nathaniel Jordan's regt. ; 
 enlisted Sept. 23, 1779; discharged Oct. 23, 1779; service, 1 mo., at Falmouth. 
 
@@ -16151,7 +15946,7 @@ Mitchell, to work on fort at Falmouth.
 
 Anderson, Rokeht, North Yarmouth. List of men raised to reinforce army, dated 
 Dec. 3, 1776 ; also, list of men raised for the term of 9 months from the time of 
-their arrival at Fishkill, as returned l>y Brig. Lemuel Thompson, dated Bruns- 
+their arrival at Fishkill, as returned by Brig. Lemuel Thompson, dated Bruns- 
 wick, July 1, 1778. 
 
 Anderson, Robert. Sergeant, Capt. Abraham Tyler's co.. Col. Thomas Poor's regt. ; 
@@ -16179,9 +15974,6 @@ from Lieut. Meconithy's co.. Col. Moseley 's regt., dated Oct. 26, 1780 ; enlist
 3 months; also, Private, Capt. Levi Ely's co.. Col. John Brown's regt.; enlisted 
 Aug. 9, 1780 ; discharged Oct. 22, 1780 ; service, 2 mos. 21 days. 
 
-
-
-IN THE WAR OF THE REVOLUTION. 237 
 
 
 
@@ -16319,7 +16111,6 @@ Northward.
 
 
 
-IX THE WAR OF THE REVOLUTION. 239 
 
 Andras, Samuel. Private, Capt. Joseph Warren's co., Lieut. Col. Wheelock's rept. ; 
 enlisted Sept. 27, 1777 ; discharged Oct. 23, 1777 ; service, 1 nio. 3 days. Roll 
@@ -16457,7 +16248,6 @@ also, order for bounty coat or its equivalent in money, dated Winter Hill, Dec.
 
 
 
-TX THE WAR OF THE REVOLUTION. 241 
 
 Andrew, Aaron. Seaman, sloop "Tyrannicide," commanded by Capt. John Fisk; 
 pay roll for service from July 1, 1776, to Sept. 30, 1776, dated Salem ; also, Prize 
@@ -16597,7 +16387,6 @@ Andrnes, Andrus, Audruss, Aondress.]
 
 
 
-IN THE WAR OF THE REVOLUTION. 243 
 
 Andrews, Aaron. Private, Capt. William Pearson's (Sd) co. ; enlisted Jan. 19, 1776; 
 roll made up to Feb. 29, 1776 ; service, 1 mo. 12 days, at Gloucester ; also, pay roll 
@@ -16733,7 +16522,6 @@ Dec. 31, 1778; service, 2 mos. 27 days, with guards at Boston.
 
 
 
-IX THE WAR OF THE REVOLUTION. 245 
 
 Andeews, Benjamin. Marine, brigantine " Hazard," commanded by Capt. John F. 
 
@@ -16781,7 +16569,7 @@ Andrews, Daniel. Private, Capt. Christopher Marshall's co.. Col. Thomas Marshall
 regt.; muster roll dated West Point, Feb. 1, 1779; enlisted June 20, 1778; enlist- 
 ment, 9 months. 
 
-Andrews, Daniel, Ips^vich. Private, Capt. Abraham Dodge's co., Col. Moses Little's 
+Andrews, Daniel, Ipswich. Private, Capt. Abraham Dodge's co., Col. Moses Little's 
 regt.; muster roll dated Aug. 1, 1775; enlisted May 3, 1775; service, 12 weeks 6 
 days ; also, company return dated Oct. 9, 1775 ; age, 20 yrs. ; also, order for 
 bounty coat or its equivalent in monej-, dated Dec. 21, 1775; also, return of men 
@@ -16870,7 +16658,6 @@ Pojje's (Bristol Co.) regt.; service, 8 days, at Rhode Island, on the alarm of D
 
 
 
-IX THE WAR OF THE REVOLUTION. 247 
 
 Andreavs, Ephraim, Berkley. Private, Capt. Samuel Tubbs's co., Col. Timothy 
 Walker's re.irt. ; muster roll dated Au^. 1, 1775; enlisted Maj- 1, 1775; service, 
@@ -17004,7 +16791,6 @@ chias, between Aug. 31 and Nov. 20, 1779.
 
 
 
-IN THE WAR OF THE REVOLUTIOX. 249 
 
 Andrews, Israel, Ipswich. Return of men enlisted into Continental Army from 3d 
 Essex Co. regt., dated Feb. 17, 1778; joined Capt. John Burnhani's co., Col. 
@@ -17139,7 +16925,6 @@ at Machias, between Aug. 31 and Nov. 20, 1779.
 
 
 
-IX THE WAR OF THE REVOLUTION. 251 
 
 Andrews, Job, Gloucester. List of men enlisted into Continental Army [year not 
 given] . 
@@ -17270,7 +17055,6 @@ Chambers's co.
 
 
 
-m THE WAR OF THE REVOLUTION. 253 
 
 Andrews, John. Capt. David Low's (3d) co., Col. Cogswell's regt. ; list of men re- 
 turned as belonging to alarm list, dated April 30, 1778. 
@@ -17284,7 +17068,7 @@ marched on the alarm of April 19, 1775; service, 3 days.
 Andrews, Jonathan. Private, Capt. Richard Dodge's co. ; order for wages dated 
 Wenham, May 9, 1777. 
 
-Andrews, Jonathan._ Private, Capt. Daniel Giddings's co.. Col. Joseph Foster's regt. ; 
+Andrews, Jonathan.  Private, Capt. Daniel Giddings's co.. Col. Joseph Foster's regt. ; 
 enlisted Jan. 31, 1776; service, 9 mos. 19 days, at Gloucester. 
 
 Andrews, Jonathan, Scarborough. Captain, 2d (Scarborough) co., 3d Cumberland 
@@ -17378,7 +17162,7 @@ bounty coat or its equivalent in money, dated Dec. 21, 1775.
 
 Andrews, Joshua, Boxford. Private, Capt. William Pearley's co.. Col. James Frye's 
 regt., wliich marched on the alarm of April 19, 1775; service, 7 days; reported 
-enlisted Fel>. 16, 1775; also, return of men in camp at Cambridge, May 17, 1775; 
+enlisted Feb. 16, 1775; also, return of men in camp at Cambridge, May 17, 1775; 
 a/so, receipt for advance pay dated Camp at Cambridge, June 22, 1775; also, 
 muster roll dated Aug. 1, 1775; enlisted April 26, 1775; service, 3 mos. 13 days; 
 also, company return [probably Oct., 1775] ; also, order for bounty coat or its 
@@ -17400,8 +17184,6 @@ listed Aug. 25, 1778; discharged Sept. 3, 1778; service, 9 days, on an alarm at
 Rhode Island. 
 
 
-
-IN THE WAR OF THE REVOLUTION. 255 
 
 Andrews, Lemuel. Private, Capt. Abner Pomeroy's co., Col. Ezra Wood's regt.; 
 pay abstracts for service from May, 1778-Feb., 1779; marched to New York; 
@@ -17532,8 +17314,6 @@ dence; reported on command at Tiverton; enlistment, 3 years; also, Capt. John
 Slewman's co., Col. Crane's (3d Artillery) regt. ; Continental Army pay accounts 
 
 
-
-IN THE WAR OF THE REVOLUTION. 257 
 
 Andrews, Reuben, continued. 
 
@@ -17667,8 +17447,6 @@ Andrews, Samuel. Private, Capt. Jonathan Houghton's co., Col. Smith's regt. [yea
 not given] . 
 
 
-
-m THE WAR OF THE REVOLUTION. 259 
 
 Andrews, Samuel Ailen, Newbaryport. Return of men enlisted into Continental 
 Army ; enlisted Feb. 12, 1781 ; enlistment, 3 years. 
@@ -17805,8 +17583,6 @@ Michael Jackson's regt. ; Continental Army pay accounts for service from Feb.
 
 
 
-IN THE WAR OF THE REVOLUTION. 261 
-
 Andrews, "William, Ipswich. Private, Capt. Simeon Brown's co., Col. Nathaniel 
 Wade's regt. ; enlisted July 20, 1778; discharged Jan. 1, 1779; service, 5 mos. 
 17 days, on an alarm at Rhode Island; stationed at East Greenwich; company 
@@ -17940,8 +17716,6 @@ ment, 8 months; roll dated Berwick; also, pay rolls for June-Sept., 1778, dated
 West Point; also, pay rolls for Nov., 1778-Jan., 1779, dated King's Ferry. 
 
 
-
-IN THE WAll OF THE REVOLUTION. 263 
 
 Andros, Benjamin. Private, Capt. Jedediah Goodwin's co., Col. Joseph Prime's regt. ; 
 enlisted May 3, 1780; service, 6 nios. 18 days, under command of Brig. Gen. 
@@ -18077,8 +17851,6 @@ Carpenter's (Bristol Co.) regt.; service, 1 mo. 15 days, in July and Aug., 1778,
 Rhode Island. 
 
 
-
-IN THE WAR OF THE REVOLUTION. 265 
 
 Androws, John. Sergeant, Capt. Benjamin Lemont's co., Col. McCobb's regt. ; 
 enlisted May 10, 1781; dist-harged Dec. 1, 1781; service, 6 mos. 20 days, near 
@@ -18216,8 +17988,6 @@ regt., which marched on the alarm of April 19, 1775 ; service, 4^ days.
 
 
 
-IX THE WAR OF THE REVOLUTION. 267 
-
 Andius, Lkvi, Great Barrington. Private, Capt. William King's co., Col. John Fel- 
 lows's regt., which marched April 21, 1775, in response to the alarm of April 19, 
 1775; service, 1 mo. 
@@ -18307,7 +18077,7 @@ rolls for Jul}-, Aug. and Sept., 1781 ; reported on command with Col. Scammell
 in Aug. and Sept.; also, muster roll for Oct. and Nov., 1781, dated York Hutts; 
 reported sick in the Jerseys. 
 
-Anesworth, Aaron, Brookfield. Descriptive list of enlisted men ; age, 19 jts. ; stat- 
+Anesworth, Aaron, Brookfield. Descriptive list of enlisted men ; age, 19 yrs. ; stat- 
 ure, 5 ft. 8 in.; complexion, dark; liair, dark; occupation, yeoman; residence, 
 Brookfield; enlisted May 15, 1782; joined Capt. James Tisdale's co., Lieut. Col. 
 Mellen's (3d) regt.; enlistment, 3 years; reported delivered clothing at various 
@@ -18353,8 +18123,6 @@ Oct. 28, 1780, 3 days ; marched on an alarm from Windsor by order of Gen.
 Fellows. 
 
 
-
-IN THE WAR OF THE REVOLUTION. 269 
 
 Angel, Jasper. Captain's Clerk ; list of prisoners sent to Boston in the cartel " Swift " 
 from Halifax, Sept. 30, 1778. 
@@ -18489,8 +18257,6 @@ return dated 1776; rei)orted wounded and in the country.
 
 
 
-m THE WAR OF THE REVOLUTION. 271 
-
 Angleton, Daniel. Private, Col. Benjamin Tupper's (10th) regt. ; payroll made up 
 for service from Jan. 1, 1782, to Jan. 1, 1783; service, 11 mos. 26 days. 
 
@@ -18624,13 +18390,6 @@ Annable, Samuel. Private, Capt. William Tupper's co.. Col. Titcomb's regt. ; ser
 Annable, William, Rochester. Private, Capt. Isaac Pope's co.. Col. William Shep- 
 ard's (3d) regt.; Continental Army pay accounts for service from March 25, 1778, 
 to Dec. 31, 1779; also, muster rolls for July, Aug., Oct., Nov., 1778, and March 
-
-
-
-IN THE WAR OF THE REVOLUTION. 273 
-
-Annable, "William, continued. 
-
 and April, 1779, dated Providence; reported sick at Tiverton in July and An?.; 
 sick at Rochester in Nov., 1778; on command at the Sliore in March and April, 
 1779 ; also, Capt. Georire Webb's (Lipht Infantry) co.. Col. Shepard's rej;t. ; Conti-- 
@@ -18765,7 +18524,6 @@ at Winter Hill, guarding Gen. Burgoyne's troops. Roll dated Bradford.
 
 
 
-IN THE WAR OF THE REVOLUTION. 275 
 
 Annis, Isaac, Bradford. Descriptive list of enlisted men, raised agreeable to resolve 
 of June 9, 1779 ; Capt. Gage's co., Col. Johnson's regt. ; age, 18 yrs. ; stature, 5 ft. 
@@ -18773,7 +18531,7 @@ of June 9, 1779 ; Capt. Gage's co., Col. Johnson's regt. ; age, 18 yrs. ; statur
 Springfield July 16, 1779, by Capt. Christopher Marshall. 
 
 Annis, Isaac, Bradford. Private, Capt. Sewall's co., Col. Sprout's regt.; Continental 
-Army paj- accounts for service from Oct. 31, 1779, to Dec. 31, 1779; also, Capt. J. 
+Army pay- accounts for service from Oct. 31, 1779, to Dec. 31, 1779; also, Capt. J. 
 Fray's co.. Col. Sprout's regt.; Continental Army pay accounts for service from 
 Jan. 1, 1780, to Oct. 16, 1780; reported died Oct. 16, 1780. 
 
@@ -18905,7 +18663,6 @@ clothing due between Jan. 1, 1781, and July, 1781 ; also, return for July, 1781,
 
 
 
-IN THE WAR OF THE REVOLUTIOX. 277 
 
 Answorth, Bexoni. Private, Capt. Silas Walker's co., Maj. Nathaniel Heath's 
 detachment of jiuards at Boston; enlisted Nov. 1, 1779; discharged Feb. 1, 1780; 
@@ -18915,7 +18672,7 @@ AxswoRTH, LvTEK. Private, Capt. John Carpenter's co. ; enlisted March U, 1779;
 discharged June 14, 1779; service, 3 mos., with guards at Springtield. 
 
 Answorth, Lvther, "VVilbraham. List of men mustered in Hampshire Co. by Col. 
-John Bliss ; 16th co. ; mustered July 24, 1780 ; age, 20 jts. ; enlistment, 3 months. 
+John Bliss ; 16th co. ; mustered July 24, 1780 ; age, 20 yrs. ; enlistment, 3 months. 
 
 Anthine, Nicholas. Private, Capt. John Reed's co.. Col. Samuel McCobb's regt. ; 
 enlisted Oct. 1, 1781; discharged Dec. 1, 1781; service, 2 mos. 1 day; company 
@@ -19045,8 +18802,6 @@ Col. Shepard's regt. ; Continental Army pay accounts for service from Jan. 1,
 1780, to March 14, 1780; also, return dated West Point, Jan. 28, 1780. 
 
 
-
-IX THE A\AR OF THE KEVOLUTIOX. 270 
 
 Anthony, James, Boston. Descriptive list of men raised to reinforce Continental Army 
 for the term of 6 months, agreeable to resolve of June 5, 1780; age, 19 yrs. ; 
@@ -19179,7 +18934,6 @@ Blanchard's co., Col. Wesson's regt. ; enlistment, 3 3-ears.
 
 
 
-IN THE WAR OF THE REVOLUTION. 281 
 
 Antonet, Pail. Private, Capt. Abel Mason's co., Col. Jacob Davis's regt. ; enlisted 
 July 30, 1780; discharired Auj?. 7, 1780; service, 12 days, on an alarm at Rhode 
@@ -19322,9 +19076,8 @@ Appleby, Zebeuee. Capt. Sprague's co. ; list of men dated Oct., 1777.
 
 
 
-IN THE WAR OF THE REVOLUTION. 283 
 
-ArPLETOx, Bexjamin, Ipswich. Corporal, Capt. Ellsha Whitney's co., which marched 
+ArPLETOx, Benjamin, Ipswich. Corporal, Capt. Ellsha Whitney's co., which marched 
 on the alarm of April 19, 177-"), from Ipswicli Hamlet to Mystic, and again on May 
 1, 177"), to Cambridge ; service, 4 days on first alarm, 16 days on second alarm. 
 
@@ -19455,9 +19208,6 @@ John Oliver's co., dated Feb. 17, 1778; joined Capt. Peat's co.. Col. Ogden's
 Aray, John. List of 6 months men raised by the town of Harwich for service in the 
 Continental Army during 1780. [See Joshua Ary.] 
 
-
-
-m THE WAR Of THE REVOLUTION. 285 
 
 Arboue, Francis. Boy, ship "General Putnam," commanded bv Capt. Daniel 
 Waters; engaged Julj' 9, 1779; service, 1 mo. 28 days. 
@@ -19605,7 +19355,6 @@ England; age, 24 yrs.; stature, 5 ft. 4 in.; complexion, dark ; hair, black.
 
 
 
-IN THE WAR OF THE REVOLUTION. 287 
 
 Archer, Edward. Return of men enlisted into Continental Army from Col. Ebenezer 
 Thayer, Jr.'a (')th Suffolk Co.) regt., dated Braintree, Jan. 27, 1778; enlisted for 
@@ -19742,7 +19491,6 @@ regt. ; enlistment, 3 years.
 
 
 
-IN THE WAR OF THE REVOLUTION. 289 
 
 Arcvlas, James. Private, Capt. David Holbrook's co., Col. William Shepard's (4th) 
 regt. ; muster rolls for Jan. and Feb., 1782, dated York Hutts ; enlistment, during 
@@ -19876,7 +19624,6 @@ Howland's Ferry.
 
 
 
-IN THE WAR OF THE REVOLUTION. 291 
 
 Armixgton, Joshua. Capt. John Pain's co. ; list of men stationed at Winter Hill and 
 Dorchester for about 2 months ; dismissed April 1, 1776. 
@@ -20025,7 +19772,6 @@ Taunton.
 
 
 
-IX THE WAR OF THE REVOLUTION. « 293 
 
 Ar.mstkong, . [This name also appears under the form of Armestrong, Armlong.] 
 
@@ -20153,17 +19899,8 @@ Armstrong, John, Boston. Descriptive list of men raised to reinforce Continental
 for the term of 6 months, agreeable to resolve of June 5, 1780 ; age, 60 yrs. ; stature, 
 5 ft. 8 in.; complexion, light; residence, Boston; arrived at Springfield Aug. 3, 
 1780; marched to camp Aug. 5, 1780, under command of Capt. Samuel Carr; 
-reported infirm, stitf in liis joints, and discharged by Gen. Glover; also, descrip- 
+reported infirm, stitf in his joints, and discharged by Gen. Glover; also, descrip- 
 tive list of enlisted men dated June, 1780 ; Capt. Cooke's co.. Col. Edward Proc- 
-
-
-
-IX THE WAK OF THE REVOLUTION. 295 
-
-
-
-Akmstrong, John, contimted. 
-
 ter's (Boston) regt. ; age, 60 yrs. ; stature, 5 ft. 9 in.; complexion, brown; res- 
 idence, Boston; enlistment, 6 months; also, return of men enlisted into Conti- 
 nental Army, agreeable to resolve of Dec. 2, 1780; enlisted March 3, 1781. 
@@ -20240,11 +19977,11 @@ Lieut. Taylor of 2d Mass. Line.
 
 Armsthono, Timothy, Iloyalston. List of men raised for the 6 months service and 
 returned by Brig. Gen. Paterson as having passed muster, in a return dated Camp 
-Totoway, Oct. 2"), 1780; also, paj- roll for 6 months men raised Ijy the town of 
+Totoway, Oct. 2"), 1780; also, pay- roll for 6 months men raised Ijy the town of 
 Royalston for service in the Continental Army during 1780; marched June 30, 
 1780; discharged Dec. 17, 1780 ; service, o mos. 27 days; «/.5o, Capt. Abel Holden's 
 (Light Infantry) co.. Col. Thomas Nixon's (6th) regt. ; pay abstract for July, 
-1780; enlisted July 5, 1780; ctlso, paj' roll for service from Aug. 1, 1780, to Dec. 
+1780; enlisted July 5, 1780; ctlso, pay' roll for service from Aug. 1, 1780, to Dec. 
 
 17, 1780, 4 mos. 17 days. 
 
@@ -20273,7 +20010,7 @@ tinental Army for the term of 6 months, agreeable to resolve of June 5, 1780;
 age, 48 yrs.; stature, 5 ft. 4 in.; complexion, light; residence, Middleborough; 
 arrived at Springfield July 27, 1780; marched to camp July 28, 1780, under com- 
 mand of Capt. Storer; r/Aso, list of men raised for the 6 months service and re- 
-turned l>y Brig. Gen. Paterson as having passed muster, in a return dated Camp 
+turned by Brig. Gen. Paterson as having passed muster, in a return dated Camp 
 Totoway, Oct. 25, 1780; also, pay roll for 6 months men raised by the town of 
 Middleliorough for service in the Continental Army during 1780; marched July 
 
@@ -20293,12 +20030,6 @@ Arnald, JosKi'H, Marlborough. Private, Capt. Daniel Barns's co., which marched
 on the alarm of April 19, 1775 ; service, 7 days. 
 
 
-
-Y 
-
-
-
-IN THE WAR OF THE REVOLUTION. 297 
 
 Arnet, Thomas, Pembroke. Return of men enlisted into Continental Army from 
 Capt. Abrani Washburn's cc, 3cl Plj-mouth Co. regt., dated Feb. 21, 1778; resi- 
@@ -20432,7 +20163,6 @@ Claverack.
 
 
 
-IN THE WAR OF THE REVOLUTION. 299 
 
 AuxoLn, David, Braintree (North Precinct). Private, Capt. Edmund Billings's co.. 
 Col. Jonathan Bass's regt. ; enlisted June 13, 1776; service, 3 days, in driving 
@@ -20568,7 +20298,6 @@ regt., which assembled on the alarm of Ai)ril 19, 1775; service, 9 days.
 
 
 
-IN THE WAR OF THE REVOLUTIOX. 301 
 
 Arnold, Joseph. Private, Capt. Squire Millard's co.. Col. John Waterman's regt. ; 
 service, 31 days, between Dec. 4, 1776, and Jan. 9, 1777 ; reported son of Thomas 
@@ -20689,7 +20418,7 @@ Col. John Waterman's regt. ; service, 30 days, between Dec. 4, 1776, and Jan.
 Arnold, Noyes, Berwick. Sergeant, Capt. Thomas Melvill's (2d) co.. Col. Thomas 
 Crafts's (Artillery) regt.; enlisted May 15, 1776; rolls made up to Dec. 1, 1776; 
 reported appointed 2d Lieutenant Dec. 1, 1776; also, 2d Lieutenant, Capt. John 
-Gill's (6th) CO., Col. Crafts's regt.; commissioned March 3, 1777; also, paj- roll 
+Gill's (6th) CO., Col. Crafts's regt.; commissioned March 3, 1777; also, pay- roll 
 for service from Feb. 1, 1777, to April 1, 1777; also, 1st Lieutenant, Capt. Jotham 
 Drury's co., Col. John Crane's (Artillery) regt. ; muster rolls for Sept.-Dec, 1777 ; 
 reported on command at Fort Mifflin in Oct., on command at Jersey in Nov., 
@@ -20699,15 +20428,11 @@ Arnold, Peter, Boston. Return of men raised agreeable to resolve of Dec. 2, 1780
 enlisted Oct. 13, 1781. 
 
 Arnold, Reihen, Ludlow. Private, Sergt. Israel Warriner's co., which marched April 
-20, 1775, in response to the alarm of April 19, 1775; service, 11<J days. 
+20, 1775, in response to the alarm of April 19, 1775; service, 11.5 days. 
 
 
 
-IN THE WAR OF THE REVOLUTION. 303 
-
-
-
-Aknold, Rhodes, Rhode Island. 1st Lieutenant, ship " Deane," commanded by Capt. 
+Aknold, Rhodes, Rhode Island. 1st Lieutenant, ship "Deane," commanded by Capt. 
 Elisha Hinman; descriptive list of officers and crew, dated Boston, Nov., 1780; 
 age, 46 yrs. ; complexion, dark ; residence, Rhode Island. 
 
@@ -20811,7 +20536,7 @@ Col. Simonds's regt.; enlisted Oct. 13, 1780; discharged Oct. 17, 1780; service,
 Arnold, Thomas. Captain, Col. Christopher Greene's (1st Rhode Island) regt. ; muster 
 roll for July, 1779, dated East Greenwich ; reported disabled. 
 
-Arnold, Thomas. Mariner, ship " Vengeance," commanded by Capt. Thomas Tliomas ; 
+Arnold, Thomas. Mariner, ship " Vengeance," commanded by Capt. Thomas Thomas ; 
 engaged June 27, 1779; discharged Aug. 27, 1779; service, 2 mos., on expedition 
 to Penobscot. 
 
@@ -20841,9 +20566,6 @@ Arnold, Timothy. Private, Capt. Zebulon Norten's co.. Col. John Ashley's (Berk-
 shire Co.) regt.; enlisted July 27, 1777; discharged Aug. 14, 1777; service, 23 
 days, at the Northward. 
 
-
-
-IX THE WAR OF THE REVOLUTION. 305 
 
 
 
@@ -20984,8 +20706,6 @@ charged Feb. 1, 1781 ; enlistment, 3 years.
 
 
 
-EN THE WAR OF THE REVOLUTION. 307 
-
 Akthertox, Caleb. Private, Capt. Moses Adams's co., Col. Eleazer Brooks's regt. of 
 guards; enlisted Nov. 10, 1777; roll made tip to Feb. 3, 1778; service, 2 mos. 23 
 days, at Cambridge; also, Capt. Ezekiel Plimpton's co., Col. Brooks's regt.; 
@@ -21125,7 +20845,6 @@ to Nov. 25, 1782, 6 mos.
 
 
 
-IN THE WAR OF THE llEVOLUTIOX. 300 
 
 Ash, Beni. Private, Capt. Eleazer Crabtree's co. ; enlisted Aug. 26, 1775 ; roll made 
 up to Dec. 31, 1775; service, 4 mos. 15 days, at Frenchman's Bay. 
@@ -21217,7 +20936,7 @@ reported Capt. Nicholson's apprentice.
 
 AsHBT, . [This name also appears under the form of Ashbey.] 
 
-AsHBT, Bexjamix. Ist Lieutenant, Capt. John Morgan's (8th) co., .3d Hampshire Co. 
+AsHBT, Benjamix. Ist Lieutenant, Capt. John Morgan's (8th) co., .3d Hampshire Co. 
 regt. ; list of officers of Mass. militia ; commissioned April 26, 1776. 
 
 AsHBY, George. List of prisoners brought to Marblehead in the cartel " Pacific " to be 
@@ -21262,11 +20981,7 @@ mos. 4 davs. Roll sworn to in Middlesex Co.
 
 
 
-I 
 
-
-
-IX THE WAR OF THE REVOLUTION". .'Ul 
 
 AsHER, Kexnept (also given Canada) , Rochester. Return of men enlisted into Con- 
 tinental Army from Capt. Jaliez Cottle's (4th) co., 4th Plymouth Co. rei^t., dated 
@@ -21395,13 +21110,6 @@ Ashley, Gillam (also given Gilham), Westfield. List of men in Col. Shepard's reg
 entitled to State liounty from Muster Master of Suffolk Co., for enlisting for 3 j-ears 
 in Continental Army, dated Council Chamber, Feb. 3, 1779; also, return of men 
 enlisted into Continental Army from Capt. John Kellogg's co. ; sworn to April 5, 
-
-
-
-IN THE WAR OF THP: REVOLUTIOX. 313 
-
-Ashley, Gillam, continued. 
-
 1779; joined Capt. Keep's co. (also giA-en Capt. Knapp's co.), Col. William Shep- 
 ard's regt. ; enlistment, durini; war ; reported a negro ; also, list of men enlisted from 
 Hampshire Co. for the term of 9 months from the time of their arrival at Fishkill, 
@@ -21529,13 +21237,6 @@ enlisted May 5, 1775; service, 3 mos. 4 days; commissioned Ensign, May 27,
 1775; also, company return [probably Oct., 1775] ; also. Captain, 1st regt.; list 
 of officers of Mass. Line ; commissioned Nov. 5, 1775, and confirmed by Congress, 
 Sept. 6, 1779; also. Col. Joseph Yose's (1st) regt.; Continental Army pay 
-
-
-
-IN THE WAR OF THE REVOLUTION. 315 
-
-Ashley, Moses, continued. 
-
 accounts for service from Jan. 1, 1777, to Dec. .31, 1779; also, muster roll dated 
 July 1, 1777; enlisted Nov. 1.3, 1776; commissioned Jan. 1, 1777; reported sick 
 and at)sent; also, muster roll dated Camp near A'allej' Forge, Jan. 6, 1778; also, 
@@ -21656,39 +21357,34 @@ way's (2d Bristol Co.:) regt.; list of officers of Mass. militia; commissioned A
 Ashly, Simeon. Capt. Warham Parks's co.. Col. Timothy Danielson's regt.; order 
 for bounty coat or its equivalent in money, dated Roxbury, Dec. 23, 1775. 
 
-Ashman, . [This name also appears under the form of Ashmun.] 
+Ashman, &mdash;. [This name also appears under the form of Ashmun.] 
 
-Ashman, . Recommendation dated Blandford, Sept. 30, 1778, given by William 
-
+Ashman, &mdash;. Recommendation dated Blandford, Sept. 30, 1778, given by William 
 Cannon, certifying tlie ability of said Ashman to command 12tli co., CoL John 
-Moseley's (3d Hampshire Co.) i"egt., in the town of Blandford in liis place. 
+Moseley's (3d Hampshire Co.) regt., in the town of Blandford in his place. 
 
-Ashman, J(jhn. Private, Capt. Samuel Sloper's (12th) co.. Col. David Mosley's (3d 
+Ashman, John. Private, Capt. Samuel Sloper's (12th) co.. Col. David Mosley's (3d 
 Hampshire Co.) regt.; enlisted June 12, 1782; discharged June 17, 1782; service, 
 6 days; marched to Northampton to support the government, June 12, 1782. 
 
 
 
-\ 
 
 
-
-IX THE WAR OF THE REVOLUTION. 317 
-
-AsHMix, JrsTus. Lieutenant, Capt. Samuel Sloper's (12th) co., Col. David Hosier's 
+Ashmun, Justus. Lieutenant, Capt. Samuel Sloper's (12th) co., Col. David Hosier's 
 (3d Hampshire Co.) i-egt.; enlisted June 12, 1782; discharged June 17, 1782; ser- 
-\\ce, 6 days ; marched to Northampton to support the government, June 12, 1782. 
+vice, 6 days ; marched to Northampton to support the government, June 12, 1782. 
 
-AsHPOLD, Bartholomkw, Salem. Return of men raised agreeable to resolve of Dec. 
+ASHPOLD, Bartholomkw, Salem. Return of men raised agreeable to resolve of Dec. 
 2, 1780 ; enlisted Sept. 28, 1781 ; enlistment, 3 years. 
 
-AsiiTON, Bexjamix, Marblehead. 2d Lieutenant, Capt. Francis Felton's co. ; pay roll 
+ASHTON, Benjamix, Marblehead. 2d Lieutenant, Capt. Francis Felton's co. ; pay roll 
 for service from Oct. 31, 1775, to Dec. 31, 177'), 2 mos. 5 days ; also, 1st Lieutenant, 
 Capt. Felton's (1st) co. ; list of officers of Mass. militia; commissioned Jan. 6, 
 1770; also, 2d Lieutenant, Capt. Felton's co. ; enlisted Jan. 4, 1776; pay rolls 
 made up to Nov. 15, 1776. 
 
-AsHTOx, Bexjamix." 2d Lieutenant, schooner "Dolphin," commanded by Capt. 
+AsHTOx, Benjamix." 2d Lieutenant, schooner "Dolphin," commanded by Capt. 
 Edward Fettyplace, Jr.; list of officers and crew dated Boston, May 26, 1777; 
 also, petition dated Boston, March 29, 1782, signed b\- Benjamin Stacey Glover, 
 asking for commission of said Ashton as commander of the schooner "Mont- 
@@ -21809,8 +21505,6 @@ Greenwich; enlistment to expire Jan. 1, 1779; also, muster roll dated Warwick,
 Nov. 7, 1778; reported sick and absent. 
 
 
-
-IN THE WAR OF THE REVOLUTION. 319 
 
 AsKiNs, Alexander, Boston (also given Damariscotta and Bristob. Return of men 
 enlisted into Continental Armj' from Capt. Benjamin Lapham's and Capt. Feter 
@@ -21939,15 +21633,13 @@ AsTAix, IcHABOD. Private, Capt. Storey's co., Col. Michael Jackson's regt.; Cont
 nental Army pay accounts for service from Jan. 1, 1780, to April 1, 1780; reported 
 deserted April 1, 1780. 
 
-AsTEN, Bexjamix. Private, Capt. John Pray's to.. Col. Joseph Vose's (1st) regt.; 
+AsTEN, Benjamix. Private, Capt. John Pray's to.. Col. Joseph Vose's (1st) regt.; 
 muster roll for June, 1781, dated Phillipsburgli ; enlisted Jan. 30, 1781 ; enlistment, 
 
 3 years; also, muster roll for Aug., 1781; also, muster rolls for Oct. and Nov., 
 1781, and Feb., 1782, dated York Huts. 
 
 
-
-IX THE WxVR OF THE REVOLUTION. 321 
 
 AsTEN, Caleb, Dracut. Private, Capt. J. B, Yarnum's co., Col. Spaulding's regt. ; 
 abstract of equipments for train band [year not given] ; also, list of men returned 
@@ -22055,7 +21747,7 @@ AsTiNGS, Job. Private, Capt. Ward Swift's co., Col. Freeman's regt.; enlisted Se
 6, 1778; service, 4 days, on an alarm at Dartmouth and Falmouth. 
 
 AsTixs, John. Private, Capt. Jonathan Wales's co., Lieut. Col. S. Williams's regt.; 
-enlisted Dec. 20, 1776; discharged March 20, 1777; service, 3 mos. 13* days. Roll 
+enlisted Dec. 20, 1776; discharged March 20, 1777; service, 3 mos. 13 days. Roll 
 dated Morristown. 
 
 AsTiNS, John. Marine, ship "Protector," commanded by Capt. John F. Williams; 
@@ -22083,8 +21775,6 @@ Heights, in March, 1776; service, 5 days.
 
 
 
-IN THE WAR OF THE REVOLUTION. 323 
-
 Atchenson, Joshua, Monson. Return of men enlisted into Continental Army from 
 Capt. Joshua Shaw's (15th) co., Col. John Bliss's rejrt., ilated March 29, 1779; 
 joined Capt. Keep's co., Col. Shepherd's regt. ; enlistment, 3 years. 
@@ -22110,7 +21800,7 @@ Atchixsox, Johx. Private, Lieut. Col. Ebenezer Sprout's co.. Col. AVilliam Shepa
 March 28, 1777; enlistment, 3 years; reported on command at Greenwich. 
 
 Atchixsox, Johx. Private, Capt. John Carpenter's co. ; enlisted March 15, 1779 ; dis- 
-charged June 15, 1779; service, 3 mos., ^vith guards at Springfield. 
+charged June 15, 1779; service, 3 mos., with guards at Springfield. 
 
 Atchixsox, Johx. Private, Capt. Abel King's co., Col. Sears's regt. ; enlisted Aug. 
 20, 1781 ; discharged Nov. 20, 1781 ; service, 3 mos., at Saratoga. 
@@ -22217,8 +21907,6 @@ for travel allowance dated Medway ; service from Nov. 3, 1777, to April 3, 1778,
 5 mos., at Camljridge. 
 
 
-
-m THE AVAR OF THE REVOLUTION. • 325 
 
 Athertox, Consider, Stoughton. Private, Capt. Peter Talbot's CO., Col. Lemuel Rob- 
 inson's regt., which marched on the alarm of April 19, 177") ; service, 5 days. 
@@ -22351,13 +22039,6 @@ Boston; service, 3 days.
 Atherton, John, Jr., Harvard. Descriptive list of men raised to reinforce Continental 
 Army for the term of 6 months, agreeable to resolve of June 5, 1780 ; age, 18 yrs. ; 
 stature, 5 ft. 9 in. ; complexion, light ; residence, Harvard ; arrived at Springfield 
-
-
-
-IX THE AVAR OF THE REVOLUTIOX. 327 
-
-Atherton, Johk, Jr., continued. 
-
 July 22, 1780 ; marched to camp July 22, 1780, under command of Capt. William 
 Scott; also, pay roll for G months men raised by the town of Harvard for service 
 in the Continental Army during 1780 ; marched July 19, 1780; discharged Dee. 
@@ -22485,12 +22166,6 @@ in the Continental Army during 1780; marched July 23, 1780 ; discharged Dec. 8,
 
 
 
-I 
-
-
-
-IX THE WAR OF THE REVOLUTION. 329 
-
 Athekton, Oliver. Private, Capt. Hezekiah Whitney's co., Col. Josiah Whitney's 
 regt. ; marched July 22, 1777, on an alarm at Rhode Island ; service, 2 days ; also, 
 Capt. Whitney's co.. Col. Job Cushing's regt. ; marched July 30, 1777, on an 
@@ -22503,7 +22178,7 @@ at Rhode Island. Roll sworn to at Lancaster.
 Atherton, Oliver, Greenfield. Sergeant, Capt. Agrippa Wells's co., Col. Samuel 
 Williams's regt., which marched April 20, 1775, in response to the alarm of April 
 19, 1775; service, 10 days; reported enlisted into the army Ma}' 1, 1775; also, 
-Capt. Wells's co.,_Col. Asa Whitcomb's regt.; muster roll dated Aug. 1, 1775; 
+Capt. Wells's co., Col. Asa Whitcomb's regt.; muster roll dated Aug. 1, 1775; 
 enlisted May 1, 1775; service, 3 mos. 8 days; also, company return [proliably 
 Oct., 1775] ; also, receipt for bounty coat or its equivalent in money, dated 
 Prospect Hill, Nov. 20, 1775; reported as lielongingto Shelburne; oZ.s7),receii)t for 
@@ -22625,8 +22300,6 @@ bounty coat or its equivalent in money, dated Chelsea, Dec. 27, 1775.
 
 
 
-IN THE WAR OF THE REVOLUTION. 331 
-
 Atkixs, . [This name also appears under the form of Adkins, Aitkens, Aitkins, 
 
 Akins, Askins, Atkin, Atkings, Atkinson, Attkins.] 
@@ -22649,7 +22322,7 @@ pay roll for Oct., 1779 ; also. Continental Army pay accounts for service from J
 1, 1780, to June 28. 1780 ; reported as serving 1 mo. 15 days as Private, \ mos. 
 13 days as Corporal. 
 
-Atkixs, Bexjamix. Private, Capt. Joseph Smith's co. ; enlisted Feb. 15, 1776 ; roll 
+Atkixs, Benjamix. Private, Capt. Joseph Smith's co. ; enlisted Feb. 15, 1776 ; roll 
 made up to Feb. 29, 1776 ; service, 14 days ; roll dated Truro ; also, pay rolls for 
 service from May 31, 1776, to Xov. 22, 1776, 5 mos. 22 days. 
 
@@ -22757,8 +22430,6 @@ Shattuck of Boston, asking that said Atkins be commissioned as commander
 of ship "Prosper" (privateer) ; granted in Council, Dec. 29, 1780. 
 
 
-
-IX THE WAR OF THE REVOLUTION. 333 
 
 Atkins, Moses, Stockbridge (also given Glass Works). Private, Capt. Means's co., 
 Col. Ebenezer Sprout's regt. ; Continental Army pay accounts for service from 
@@ -22895,11 +22566,6 @@ vice from July 24, 1778, to Aug. 22, 1778, dated Boston ; reported disdiarged Au
 
 
 
-I 
-
-
-
-IN THE WAR OF THE REVOLUTION. 335 
 
 Atkinson, John, Boston. Capt. Joshua Brown's co., Col. Timothy Bigelow's regt. ; 
 certificate of enlistment given by Lieut. James Perkins, dated Boston, May 19, 
@@ -22912,7 +22578,7 @@ Capt. Jonathan Haraden ; pay roll for service from Nov. 1, 1777, to June 27, 177
 7 mos. 27 days ; reported sick at Martinique. 
 
 Atkinson, John, Maiden. Gunner, Capt. Treadwell's co., Col. John Crane's regt.; 
-Continental Army paj- accounts for service from Jan. 1, 1780, to May 2, 1780. 
+Continental Army pay- accounts for service from Jan. 1, 1780, to May 2, 1780. 
 
 Atkinson, John, PelhanT. Descriptive list of enlisted men belonging to Hampshire Co. ; 
 age, 16 yrs. ; stature, 5 ft.; complexion, light; hair, light; occupation, farmer; 
@@ -23032,8 +22698,6 @@ Brig. Gen. Paterson as having passed muster, in a return dated Camp Totoway,
 Oct. 25. 1780. 
 
 
-
-IN THE WAR OF THE REVOLUTION. 337 
 
 Atsetts, Joseph, Hatfield. List of men raised for the 6 months service and returned by 
 Brig. Gen. Paterson as having passed muster, in a return dated Camp Totoway, 
@@ -23173,8 +22837,6 @@ July 3, 1780; marched to camp July 5, 1780, under command of Capt. Frothing-
 ham of the artillery. 
 
 
-
-IN THE WAR OF THE REVOLUTION. 339 
 
 Attwood, Johx. Private, Capt. Nathaniel Goodwin's cc, Col. Theophilus Cotton's 
 regt. ; enlisted Sept. 2'), 1777; discharged Oct. 31, 1777; service, 1 mo. 6 days; 
@@ -23318,12 +22980,8 @@ Jan. 9, 1781 ; service, G mos.
 
 
 
-IX THE WAR OF THE REVOLUTION. 341 
-
-
 
 Atwhood, Joseph, Oxford. Pay roll for 6 months men raised by the town of Oxford for 
-
 service in the Continental Army during 1780 ; marched July 9, 1780 ; discharged 
 Jan. 9, 1781 ; service, 6 nios. 
 
@@ -23458,7 +23116,6 @@ Commodore John Manley.
 
 
 
-IX THE WAR OF THE REVOLUTION. 343 
 
 Atwood, Elisha, Eastham. Private, Capt. Solomon Higgins's co. ; enlisted July 13, 
 1775; discharged Dec. 31, 1773; service, 6 mos. 3 days; also, Corporal, Capt. 
@@ -23598,7 +23255,6 @@ foot CO. in Bradford for defence of Cape Ann.
 
 
 
-IN THE WAR OF THE REVOLUTIOX. :U5 
 
 Atwood, Jesse, "Westfield. Private, Capt. Warham Parks's co., Col. Timothy Daniel- 
 son's regt. ; muster roll dated Aug. 1, 1775; enlisted May 4, 1775 ; service, 3 mos. 
@@ -23719,7 +23375,7 @@ Oxford; mustered July 17, 1779; enlistment, 9 months; also, Capt. Redding's
 CO., 14th regt.; enlisted July 26, 1779; discharged April 25, 1780; enlistment, 9 
 months ; also, list of men raised for tlie 6 months service and returned by Brig. 
 Gen. Paterson as having passed muster, in a return dated Camp Totoway, Oct. 25, 
-1780; also, Private, Capt. Joseph Bates's co., 14th regt. ; paj' roll for 2 mos. ser- 
+1780; also, Private, Capt. Joseph Bates's co., 14th regt. ; pay' roll for 2 mos. ser- 
 vice, from Aug. 1, 1780, to Oct. 1, 1780; also, Capt. Bates's co., Lieut. Col. John 
 Brooks's (7th) regt. ; muster roll for Jan., 1781, dated West Point; enlisted July 
 2, 1780; discharged Jan. 2, 1781 ; enlistment, 6 months. 
@@ -23733,9 +23389,6 @@ Johnson's regt., which marched April 20, 1775, in response to the alarm of April
 Capt. Nathaniel Gage's co.. Col. James Frye's regt.; company return dated 
 Cambridge, Sept. 6, 1775. 
 
-
-
-l>s^ THE WAR OF THE REVOLUTION. 347 
 
 
 
@@ -23838,7 +23491,7 @@ arrival at Bennington ; also, return of men enlisted into Continental Army from
 Capt. Joshua Jordan's (2d) co.. Col. Peter Noyes's (1st Cumljerland Co.) regt., 
 dated Cape Elizabeth, Nov. 20, 1778; joined Capt. White's co.. Col. Francis's 
 regt.; enlistment, 3 years; also, PriA-ate, Capt. White's co., Col. Benjamin Tup- 
-per's regt. ; Continental Armj- paj- accounts for service from Jan. 1, 1777, to Dec. 
+per's regt. ; Continental Armj- pay- accounts for service from Jan. 1, 1777, to Dec. 
 31, 1779; also, muster roll for March, 1779, dated West Point. 
 
 Atavood, Stephen, Cape Elizabeth. List of men serving in armed A-essels, etc., who 
@@ -23866,8 +23519,6 @@ Atavood, Williaji. PriA-ate, Capt. Nathaniel Gage's co.. Col. James Frye's regt.
 return of men in camp at Cambridge, May 17, 1775. 
 
 
-
-IN THE WAR OF THE REVOLUTION. 349 
 
 Atwood, William, Plymouth. Private, Capt. Pelep Wadsworth's co.. Col. Cotton's 
 regt. ; muster roll dated Aug. 1, 177"); enlisted May 2, 1775; service, 3 mos. 7 
@@ -24010,8 +23661,6 @@ muster roll for Nov., 1776.
 
 
 
-IN THE WAR OF THE REVOLUTION. 351 
-
 AiLDREDGE, JOSEPH. Private, Capt. William Tupper's co., Col. Titcomb's regt. ; ser- 
 vice, 22 days, in May and June, 1777, at Rhode Island. 
 
@@ -24148,7 +23797,6 @@ of Oct. 29, 1781, at Saratoga.
 
 
 
-IN THP: AVAR OF THE REVOLUTIOX. 353 
 
 Austen, Elijah. Private, Capt. John King's co.. Col. Hopkins's (Berkshire Co.) 
 resJTt. ; enlisted July 15, 1776; discharged July 31, 177G; service, 16 days, by order 
@@ -24197,7 +23845,7 @@ Ai'STEX, Nathaxiel. Private, Capt. Jacob Haskins's co.. Col. John Jacobs's regt.
 enlisted June 25, 1778; discharged Jan. 1, 1779; service, 6 mos. 8 days, on an 
 alarm at Rhode Island. Roll dated Tiverton, R. I. 
 
-AusTEX, Samvel. Private, Capt. William Fellows's (Artiller^v) co., Berkshire Co. 
+AusTEX, Samvel. Private, Capt. William Fellows's (Artillery) co., Berkshire Co. 
 regt.. Gen. Fellows's brigade; marched to Kingsbury, N. Y., July 3, 1777; ser- 
 vice, 14 days. Roll dated Sheffield. 
 
@@ -24283,9 +23931,8 @@ vice, 16 days.
 
 
 
-IX THE WAR OF THE REVOLUTION. 355 
 
-Austin, Bexjamix, Pittsfield. Private, Capt. David Noble's co., Col. John Paterson'a 
+Austin, Benjamix, Pittsfield. Private, Capt. David Noble's co., Col. John Paterson'a 
 (26th) regt. ; muster roll dated Aug. 1, 1775; enlisted April 29 (also given 22), 
 1775; service, 2 nios. 6 days ; marched to Cambridge ; «/.?o. company return dated 
 Oct. 6, 1775; reported enlisted in the train July 1, 1775; alsn, Capt. John Strong's 
@@ -24417,9 +24064,6 @@ of Woburn for service in the Continental Army during 1780; marched July 12,
 
 
 
-IN THE WAR OF THE REVOLUTION. 357 
-
-
 
 ArsTix, Jacob, Raynliam. Serireant, Capt. John King's co., Col. Timothy "Walker's 
 regt. ; muster roll dated Aug. 1, 1775; enlisted May 3, 1775; service, 3 mos. 5 
@@ -24489,7 +24133,7 @@ pay accounts for service from Jan. 1, 1780, to Dec. 31, 1780.
 
 
 Austin, Johx. Recommendation dated West Point, April 28, 1782, signed by Col. 
-Crane of the artillery, for the appointment of said Austin as 2d Lieutenant in liis 
+Crane of the artillery, for the appointment of said Austin as 2d Lieutenant in his 
 regiment; commissioned May 17, 1782. 
 
 AvsTix, John, Jr., Methuen. Private, Capt. James Mallone's co., which marched on 
@@ -24551,15 +24195,6 @@ vice, 5 days ; also, Capt. Kempton's co.. Col. Danielson's regt. ; muster roll d
 Aug. 1, 1775; enlisted May 4, 1775; service, 3 mos. 4 days; also, order for bount3' 
 coat or its equivalent in money, dated Roxbury, Oct. 30, 1775; also, list of men 
 mustered in SuflFolk Co. by Nathaniel Barber, dated Boston, Aug. 17, 1777 ; Capt. 
-
-
-
-IN THE WAR OF THE REVOLUTION. 359 
-
-
-
-Austin, Joshua, continued. 
-
 Jarvis's co., Col. Henry Jackson's rest. ; enlistment, 3 .rears ; also, Capt. Thomas 
 Hunt's (8th) CO., Col. Henry Jackson's (16th) retrt. ; Continental Army pay 
 accounts for service from July 10, 1777, to Dec. 31, 1779; reported deserted May 
@@ -24570,7 +24205,7 @@ regt. ; muster roll for April, 1779, dated Pawtuxet; reported on command at
 Newton ; also, descriptive list of enlisted men ; age, 33 yrs. ; stature, 5 ft. 9 In. ; 
 complexion, dark; hair, dark; occupation, yeoman; residence, Dartmouth; en- 
 listed March 1, 1780, by Ensign Phelon ; joined Capt. Hunt's Co., Col. Jackson's 
-regt. ; enlistmentj. during war; also. Continental Army paj' accounts for service 
+regt. ; enlistmentj. during war; also. Continental Army pay' accounts for service 
 from March 1, 1780, to Dec. 31, 1780; also, muster roll for April, 1780; reported 
 joined from desertion April 20, 1780. 
 
@@ -24683,7 +24318,7 @@ Oct. 12, 1781 ; service, 11 days.
 
 Austin, Seth, Dighton. 2d Lieutenant, Capt. Elijah Walker's (9th) co., 2d Bristol 
 Co. regt. ; list of officers of Mass. militia ; commissioned Ai)ril 26, 1776 ; also, Capt. 
-Joseph Durfee's co.. Col. Tliomas Carpenter's regt. ; list of officers of Mass. militia ; 
+Joseph Durfee's co.. Col. Thomas Carpenter's regt. ; list of officers of Mass. militia ; 
 chosen by order of Sept. 15, 1776; also, Capt. Walker's co., Col. Pope's (Bristol 
 Co.) regt. ; service, 24 days, at Rhode Island, on the alarm of Dec. 8, 1776; also, 
 Capt. Walker's co.,,Col. Jolm Hathaway's (Bristol Co.) regt.. Brig. Gen. God- 
@@ -24691,8 +24326,6 @@ frey's brigade; service, 7 days, at Rhode Island, on the alarm of Aug. 2, 1780;
 marched to Tiverton, R. I. 
 
 
-
-IN THE WAR OF THE REVOLUTION. 361 
 
 ArsTix, Shcbael. Drummer, Capt. William Foord's co., Col. John Brown's regt. ; 
 enlisted July 21, 1780; discharged Oct. 27, 1780; service, 3 mos. 6 days. 
@@ -24831,10 +24464,8 @@ Private; enlisted May 15, 1775; mustered July 11, 1775; reported died Aug. 7,
 
 
 
-IX THE WAR OF THE REVOLUTIOX. 363 
-
-AvERAL, William, Gloucester. Private, Cai>t. Warner's co., Col. Little's regt. ; com- 
-pany return [probably Oct., 1775] ; enlisted May 3, 1775 ; age, 20 jts. 
+AvERAL, William, Gloucester. Private, Capt. Warner's co., Col. Little's regt. ; com- 
+pany return [probably Oct., 1775] ; enlisted May 3, 1775 ; age, 20 yrs. 
 
 AvERED, Timothy, Norwich. Return of men enlisted into Continental Army prior to 
 Maj' 17, 1777, from Capt. John Kirkland's CO.; joined Capt. Wheeler's co., Col. 
@@ -24929,7 +24560,7 @@ AvEiiiLL, . [This name also appears under the form of Avariel, Averal, Averel,
 
 Averell, Averil, Averrill, Avery, Avrell, Avrill, Everall.] 
 
-AvERiLL, Bexjamix. Private, Capt. Nathaniel Wade's co., Col. Jolin Baker's (3d 
+AvERiLL, Benjamix. Private, Capt. Nathaniel Wade's co., Col. Jolin Baker's (3d 
 Essex Co.) regt.; return of men in service Ai)ril 17, 1775; reported released from 
 service and place taken by John Peters. 
 
@@ -24970,8 +24601,6 @@ loading in Sheepscot River.
 
 
 
-IN THE WAR OF THE REVOLUTIOX. 365 
-
 AvEKiLL, Joseph. Private, Capt. Joseph Libby's (9tli) co., Col. Benjamin Foster's 
 (Lincoln Co.) regt. ; enlisted June 23, 1777; discharged July IG, 1777; service, 
 23 days, at Machias and adjacent rivers, when ship " Ambuscade " lay in the 
@@ -25006,7 +24635,7 @@ shire Co.) regt.; enlisted July 18, 1779; discharged Aug. 22, 1779; service, 1 m
 Avert, Amos, Northfield. Private, Capt. James Walsworth's co.. Col. Elisha Porter's 
 (Hampshire Co.) regt.; enlisted July 22, 1779; discharged Aug. 27, 1779; ser- 
 vice, 1 mo. 11 days, at New London, Conn. ; also, descriptive list of enlisted men ; 
-age, 22 jts. ; stature, 5 ft. 9 in.; complexion, light; hair, light; occupation, 
+age, 22 yrs. ; stature, 5 ft. 9 in.; complexion, light; hair, light; occupation, 
 farmer ; residence, Northfield ; enlisted March 29, 1781 ; enlistment, 3 years. 
 
 Avert, Amos. Private, Capt. John Mills's co., Col. Joseph Yose's (1st) regt.; muster 
@@ -25049,7 +24678,7 @@ out on roll] ; also, pay roll for service from May 7 to Aug. 1, 177"), 3 nios.2 
 also, company return dated Oct. 6, 1775; also, Wst of officers in Col. John Bailey's 
 regt. in need of clothing, dated Dorchester, Oct. 22, 1778 ; also, return of officers 
 in Lieut. Col. Ezra Badlam's (2d) regt. in service Sept. 24, 1779, dated Boston, 
-Dec. 7, 1779; also, Co\. Sherburn's regt.; Continental Army pay accounts for 
+Dec. 7, 1779; also, Co. Sherburn's regt.; Continental Army pay accounts for 
 service from Feb. 15, 1777, to March 5, 1780 ; reported also Chaplain to 4th Mass. 
 brigade. 
 
@@ -25106,7 +24735,6 @@ sion as Lieutenant in Col. John Allan's regt. ; allowed in Council, March 27, 17
 
 
 
-IX THE WAR OF THE REVOLUTION. 367 
 
 Avert, John. Private ; list of men returned as serving on main guard under Lieut. 
 Col. Loammi Baldwin, July 3, 1775. 
@@ -25238,7 +24866,6 @@ dated June 28, 1777.
 
 
 
-IN THE WAR OF THE REVOLUTION. 369 
 
 Avert, Samuel, Lincoln. Descriptive list of men enlisted from Middlesex Co.; age, 
 40 yrs.; stature, 3 ft. 3 in; complexion, dark; hair, dark; eyes, blue; occupa- 
@@ -25293,7 +24920,7 @@ pay abstract for travel allowance, etc., dated Long Island, Sept. 2, 1776.
 
 Avis, . [This name also appears under the form of Aves.] 
 
-Avis, Johx, Worcester. Pri\-ate, Capt. Pierce's co.. Col. Timothy Bigelow's regt. ; 
+Avis, Johx, Worcester. Private, Capt. Pierce's co.. Col. Timothy Bigelow's regt. ; 
 Continental Army pay accounts for service from Jan. 1, 1780, to March 31, 1780; 
 also, muster roll for Jan. -June, 1780, dated Robinson's Farms ; enlisted March 
 31, 1777; discharged March 31, 1780; enlistment, 3 j-ears. 
@@ -25376,7 +25003,6 @@ ton; engaged July 10, 1776; discharged Dec. 25, 1776; service, 5 mos. 15 days.
 
 
 
-IX THE WAR OF THE REVOLUTION. 371 
 
 AxTEL, Daniel. Private, Capt. Seth Newton's CO., Col. Ahijah Stearns's refft- ; enlisted 
 April 1, 1778; discharged Jul.v 2, 1778; service, 3 mos. 2 days, with guards at 
@@ -25508,18 +25134,15 @@ ter roll dated Aug. 1. 1775; enlisted May 21, 1775; service, 2 mos. 12 days; als
 list of men in Capt. Wood's co. who agreed to serve the month of Jan., 1776, 
 dated Medford ; also, pay abstracts for Feb. and March, 1776. 
 
-j\yer, . [This name also appears under the form of Aeors, Aiars, Air, Aire, Aires, 
+Ayer, . [This name also appears under the form of Aeors, Aiars, Air, Aire, Aires, 
 
 Airs, Ares, Ayars, Ayers, Ayors, Ayr, Ayre, Ayree, Ayres, Ayrs, Eair, Fares, 
 Ears, Eayers, Eayr, Eayres, Eayrs, Eyres, Eyrss.] 
 
 
-
-IX THE WAIl OF THE REVOLUTION. 373 
-
 Ayer, . Sergeant, Capt. Drury's co., Col. Nixon's regt. [year not given] . 
 
-Ater, Bexjami.v, Buxton. Descriptive list of men raised to reinforce Continental 
+Ater, Benjami.v, Buxton. Descriptive list of men raised to reinforce Continental 
 Army for the term of 6 months, agreeable to resolve of June r>, 17S0; age, 16 yrs. ; 
 stature, 5 ft. 6 in.; complexion, dark; residence, Buxton; arrived at Springfield 
 July 20, 1780 ; marched to camp July 20, 1780, under command of Capt. Benjamin 
@@ -25591,7 +25214,7 @@ returned to this town " [j'ear not given] .
 
 Ater, Nathan-, Haverhill. Private, Capt. James Sawyer's co., Col. James Frj-e's 
 rejrt.; return of men in camp at Camhridse, May 17, 1775; also, Corporal; com- 
-pany return [probal>ly Oct., 1775] ; also, order for bounty coat or its equivalent 
+pany return [probably Oct., 1775] ; also, order for bounty coat or its equivalent 
 in money, dated Cambridge, Dec. 26, 1775. 
 
 Ater, Nathan. Private, Capt. Nathaniel Marsh's co., Maj. Gage's regt. ; enlisted 
@@ -25602,7 +25225,7 @@ Ayer, Richard, Haverhill. Captain of a company. Col. Jolinsou's regt., which
 marched on the alarm of April 19, 1775 ; service, 7i days. 
 
 Ayer, Richard, Bradford. Private, Cajit. Nathaniel Gage's co.. Col. James Frye's 
-regt., which marched on the alarm of \\m\ 19, 1775; service, 7 days ; also, return 
+regt., which marched on the alarm of m\ 19, 1775; service, 7 days ; also, return 
 of men in camp at Cambridge, May 17, 1775. 
 
 Ayer, Samuel, Jr., Haverhill. Private, Capt. Ebenezer Colby's co.. Col. Johnson's 
@@ -25654,8 +25277,6 @@ Woodbridge's regt. ; pay abstract for travel allowance to and from Ticonderoga,
 in 1776. 
 
 
-
-IX THE WAR OF THE REVOLUTION. 375 
 
 Ayers, Edward. Private, Capt. Thomas Cushing's co. ; pay roll for service from Oct. 
 25, 1781, to April '24, 1782, 6 mos., at Castle and Governor's Islands; also, pay 
@@ -25790,8 +25411,6 @@ given Oct. 10, 1778).
 
 
 
-IN THE AVAR OF THE REVOLUTION. 377 
-
 Ayers, Joseph, Weymouth. Private, Capt. Joseph Trufant's (Independent) co. ; en- 
 listed May 9, 1775 ; service, 8 mos. ; also, order for bounty coat or its equivalent 
 in money, dated Weymouth, Dec. 30, 1775; also, pay roll for service from Jan. 1, 
@@ -25909,9 +25528,9 @@ town, March 25, 1776.
 
 Ayers, Thomas, Gloucester. Private, Capt. Nathaniel Warner's co., Col. Moses 
 Little's regt.; muster roll dated Aug. 1, 1775; enlisted May 3, 1775; service, 3 
-mos. 6 days; a/.vo, company return [probabl^v Oct., 1775] ; age, 26 yrs. ; discharged 
+mos. 6 days; a/.vo, company return [probably Oct., 1775] ; age, 26 yrs. ; discharged 
 Oct. 8, 1775; also, Capt. William Pearson's (.3d) co. ; enlisted Jan. 10, 1776; rolls 
-made up to May 31, 1776; service, 4 mos. 21 daj's, at Gloucester; also, paj- roll 
+made up to May 31, 1776; service, 4 mos. 21 daj's, at Gloucester; also, pay- roll 
 for 1 mo. 22 days service between June 1 and Aug. 31, 1776, at Gloucester. 
 
 Ayers, William, Weymouth. Private, Capt. Joseph Trufant's (Independent) co. ; 
@@ -25924,9 +25543,6 @@ James Converse's (4th Worcester Co.) regt. ; list of officers of Mass. militia ;
 missioned May 31, 1776; also, list of officers; drafted to serve in Capt. Joseph 
 Cutler's CO. [year not given] . 
 
-
-
-IN THE WAR OF THE REVOLUTION. 379 
 
 
 
@@ -26065,8 +25681,6 @@ regt.; marched on an alarm at Bennington Aug. 17, 1777; service, 4 days.
 
 
 
-EST THE WAR OF THE REVOLUTIOX. 381 
-
 Ayres, Eli. Private, Capt. John Banister's co., Col. Job Cushing's regt.; enlisted 
 Sept. 7, 1777 ; discharged Nov. 29, 1777 ; service, 3 mos. 2 days, at the Northward. 
 
@@ -26084,7 +25698,7 @@ Ayres, Jabez. Private, Capt. Thomas Whipple's co. ; service, .5 mos., between Ap
 
 Ayres, Jacob, Manchester. Capt. Kimball's co.. Col. Mansfield's regt.; receipt foi 
 advance pay dated Cambridge, July 1, 1775; also. Private; muster roll dated 
-Aug. 1, 1775; enlisted June 1, 1775; ser\-ice, 2 mos. 5 days; also, company 
+Aug. 1, 1775; enlisted June 1, 1775; service, 2 mos. 5 days; also, company 
 return dated Winter Hill, Oct. 6, 1775. 
 
 Ayres, Jedediah, Belchertown. Private, Capt. Job Alvord's co.. Col. S. Murray's 
@@ -26097,7 +25711,7 @@ Ayres, Johx. List of men mustered in Suffolk Co. as returned b.v Nathaniel Barbe
 Muster Master, dated Boston, March 30, 1777 ; Capt. White's co., Col. Francis's 
 regt. 
 
-Ayres, Johx, Penol>scot. Return of men enlisted into Continental Army from Capt. 
+Ayres, Johx, Penobscot. Return of men enlisted into Continental Army from Capt. 
 Green's (South Leicester) co., Worcester Co. regt., dated Leicester, Feb. 11, 1778; 
 residence, Penobscot; enlisted for town of Leicester; joined Capt. Allen's co.. 
 Col. Crane's regt.; enlistment to expire Jan. 1, 1781. 
@@ -26199,13 +25813,6 @@ age, 44 yrs. 4 mos.; stature, 5 ft. 8 in.; complexion, dark; hair, dark; eyes,
 dark; residence, Manchester; enlisted as Corporal Dec. 11, 1779, by Lieut. Col. 
 Newhall; joined Capt. AVhite's co.. Col. Rufus Putnam's (5th) regt.; enlistment, 
 during war; also, Corporal, Capt. Hatfield White's co.. Col. Putnam's regt.; Con- 
-
-
-
-IN THE WAR OF THE REVOLUTION. 383 
-
-Ayres, Samuel, continued. 
-
 tinental Army pay accounts for service from Jan. 1, 1780, to Dec. 31, 1780; re- 
 ported as serving 7 mos. as Private, 5 mos. as Corporal; also, muster roll for 
 Jan., 1781, dated West Point. 
